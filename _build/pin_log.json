@@ -1957,6 +1957,126 @@
    ],
    "title_added": true,
    "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794540",
+   "board": "Gifts for Mom",
+   "image": "pins/pin109_mom_minimal_green.png",
+   "link": "/gifts-for-mom/",
+   "style": "minimal (big headline)",
+   "palette": "evergreen gold",
+   "format": "short",
+   "headline": "Christmas gifts mom will actually use",
+   "search_phrase": "christmas gifts for mom",
+   "title": "Christmas Gifts for Mom She Will Actually Use: 14 Cozy Picks Under $50",
+   "note": "bandit slot 1",
+   "also_saved_to": [
+    {
+     "board": "Gifts for Her Under $50",
+     "repin_id": "251709066671794549",
+     "date": "2026-11-28"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794541",
+   "board": "Stocking Stuffers Under $15",
+   "image": "pins/pin110_stocking_minimal_green.png",
+   "link": "/stocking-stuffers-under-15/",
+   "style": "minimal (big headline)",
+   "palette": "evergreen gold",
+   "format": "short",
+   "headline": "Cheap stocking stuffers that feel thoughtful",
+   "search_phrase": "cheap stocking stuffers",
+   "title": "Cheap Stocking Stuffers That Feel Thoughtful: 13 Ideas Under $15",
+   "note": "bandit slot 2 (format wordy -> short to keep the 3+3 split, since both refresh pins are wordy)",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794542",
+   "board": "Amazon Finds Under $25",
+   "image": "pins/pin111_finder_list_red.png",
+   "link": "/gift-finder/?max=15",
+   "style": "numbered list",
+   "palette": "christmas red",
+   "format": "short",
+   "headline": "All 53 gifts under $15, sorted",
+   "search_phrase": "gifts under $15",
+   "title": "Gifts Under $15: All 53 Gift Ideas in One List, Sorted by Who They Are For",
+   "note": "bandit slot 3 (guide neighbor -> Gift Finder for the daily ORGANIZER pin)",
+   "angle": "organizer",
+   "also_saved_to": [
+    {
+     "board": "Stocking Stuffers Under $15",
+     "repin_id": "251709066671794550",
+     "date": "2026-11-28"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794544",
+   "board": "Teacher Christmas Gifts",
+   "image": "pins/pin112_teacher_teaser_green.png",
+   "link": "/teacher-christmas-gifts/",
+   "style": "teaser (curiosity gap)",
+   "palette": "evergreen gold",
+   "format": "wordy",
+   "headline": "Teacher Christmas Gifts: #5 Is the Sneaky Favorite",
+   "search_phrase": "teacher christmas gifts",
+   "title": "Teacher Christmas Gifts Under $25: 14 Picks (#5 Is the Sneaky Favorite)",
+   "note": "bandit slot 4 (guide swapped neighbor -> teacher: teacher gets 1/day)",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794546",
+   "board": "White Elephant Gift Ideas",
+   "image": "pins/pin113_elephant_funny_refresh_cream.png",
+   "link": "/white-elephant-gifts-under-25/",
+   "style": "numbered list",
+   "palette": "cream classic",
+   "format": "wordy",
+   "headline": "Funny White Elephant Gifts That Steal the Show",
+   "search_phrase": "funny white elephant gifts",
+   "title": "Funny White Elephant Gifts That Steal the Show: 15 Ideas Under $25",
+   "note": "REFRESH (replaces bandit slot 5)",
+   "refresh_of": "251709066671414702",
+   "also_saved_to": [
+    {
+     "board": "Amazon Finds Under $25",
+     "repin_id": "251709066671794552",
+     "date": "2026-11-28"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-28",
+   "pin_id": "251709066671794548",
+   "board": "White Elephant Gift Ideas",
+   "image": "pins/pin114_elephant_under20_refresh_cream.png",
+   "link": "/white-elephant-gifts-under-25/",
+   "style": "numbered list",
+   "palette": "cream classic",
+   "format": "wordy",
+   "headline": "White Elephant Gift Ideas Under $20 (No Duds)",
+   "search_phrase": "white elephant gift ideas under $20",
+   "title": "White Elephant Gift Ideas Under $20 (No Duds): Cheap Swaps People Fight Over",
+   "note": "REFRESH (replaces bandit slot 6)",
+   "refresh_of": "251709066671486077",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
   }
  ]
 }
