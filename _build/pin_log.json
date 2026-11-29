@@ -2077,6 +2077,165 @@
    "refresh_of": "251709066671486077",
    "title_added": true,
    "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812064",
+   "board": "Stocking Stuffers Under $15",
+   "image": "pins/pin115_neighbor_list_red.png",
+   "link": "/neighbor-christmas-gifts-under-15/",
+   "style": "numbered list",
+   "palette": "christmas red",
+   "format": "short",
+   "headline": "14 neighbor gifts under $15",
+   "search_phrase": "neighbor christmas gifts",
+   "title": "Neighbor Christmas Gifts Under $15: 14 Easy Ideas From Cocoa Bombs to Candle Tins",
+   "note": "bandit slot 1 (guide coworker -> neighbor: Secret Santa already gets today's refresh pin)",
+   "also_saved_to": [
+    {
+     "board": "Amazon Finds Under $25",
+     "repin_id": "251709066671812091",
+     "date": "2026-11-29"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812069",
+   "board": "Stocking Stuffers Under $15",
+   "image": "pins/pin116_stocking_spotlight_red.png",
+   "link": "/stocking-stuffers-under-15/",
+   "style": "single-product spotlight",
+   "palette": "christmas red",
+   "format": "wordy",
+   "headline": "The stocking stuffer everyone borrows: a clip-on book light",
+   "search_phrase": "stocking stuffer ideas",
+   "title": "Stocking Stuffer Ideas: The Clip-On Book Light Everyone Borrows + 12 More Under $15",
+   "note": "bandit slot 2",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812074",
+   "board": "Gifts for Mom",
+   "image": "pins/pin117_grandma_headline_red.png",
+   "link": "/gifts-for-grandma-under-50/",
+   "style": "headline (X under $Y)",
+   "palette": "christmas red",
+   "format": "short",
+   "headline": "Gifts for grandma under $50",
+   "search_phrase": "christmas gifts for grandma",
+   "title": "Christmas Gifts for Grandma Under $50: 14 Cozy, Useful Ideas She Will Love",
+   "note": "bandit slot 3",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812078",
+   "board": "Amazon Finds Under $25",
+   "image": "pins/pin118_finder_list_cream.png",
+   "link": "/gift-finder/",
+   "style": "numbered list",
+   "palette": "cream classic",
+   "format": "short",
+   "headline": "Every gift idea, sorted by budget",
+   "search_phrase": "christmas gift ideas",
+   "title": "Christmas Gift Ideas Sorted by Budget: 164 Gifts Under $15, $25 and $50 in One List",
+   "note": "bandit slot 4 (stocking numbered list -> daily ORGANIZER pin; wordy -> short to keep the 4+4 split)",
+   "angle": "organizer",
+   "also_saved_to": [
+    {
+     "board": "Gifts for Her Under $50",
+     "repin_id": "251709066671812092",
+     "date": "2026-11-29"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812080",
+   "board": "White Elephant Gift Ideas",
+   "image": "pins/pin119_elephant_quote_red.png",
+   "link": "/white-elephant-gifts-under-25/",
+   "style": "dark quote",
+   "palette": "christmas red",
+   "format": "short",
+   "headline": "Wait, I'm stealing that one. (White elephant gifts under $25)",
+   "search_phrase": "white elephant gift ideas",
+   "title": "White Elephant Gift Ideas Under $25 That Everyone Tries to Steal: 15 Picks",
+   "note": "bandit slot 5 (guide stocking -> white elephant: stocking already had 2 slots + a refresh; white elephant had none)",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812084",
+   "board": "Teacher Christmas Gifts",
+   "image": "pins/pin120_teacher_spotlight_pink.png",
+   "link": "/teacher-christmas-gifts/",
+   "style": "single-product spotlight",
+   "palette": "candy pink",
+   "format": "wordy",
+   "headline": "The teacher gift used every single day: Flair pens",
+   "search_phrase": "teacher christmas gifts",
+   "title": "Teacher Christmas Gifts: Flair Pens They Use Every Day + 13 More Under $25",
+   "note": "bandit slot 6",
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812085",
+   "board": "Stocking Stuffers Under $15",
+   "image": "pins/pin121_stocking_refresh_cream.png",
+   "link": "/stocking-stuffers-under-15/",
+   "style": "numbered list",
+   "palette": "cream classic",
+   "format": "wordy",
+   "headline": "Stocking Stuffers Under $15 That Don't Feel Cheap",
+   "search_phrase": "stocking stuffers under $15",
+   "title": "Stocking Stuffers Under $15 That Don't Feel Cheap: 13 Little Gifts They'll Keep",
+   "note": "REFRESH (replaces bandit slot 7)",
+   "refresh_of": "251709066671355968",
+   "also_saved_to": [
+    {
+     "board": "Amazon Finds Under $25",
+     "repin_id": "251709066671812093",
+     "date": "2026-11-29"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-11-29",
+   "pin_id": "251709066671812087",
+   "board": "White Elephant Gift Ideas",
+   "image": "pins/pin122_secretsanta_refresh_cream.png",
+   "link": "/coworker-secret-santa-gifts-under-25/",
+   "style": "numbered list",
+   "palette": "cream classic",
+   "format": "wordy",
+   "headline": "Secret Santa Gifts Under $25 for Any Coworker",
+   "search_phrase": "secret santa gifts under $25",
+   "title": "Secret Santa Gifts Under $25 for Any Coworker: 13 Safe Picks They'll Like",
+   "note": "REFRESH (replaces bandit slot 8)",
+   "refresh_of": "251709066671515317",
+   "also_saved_to": [
+    {
+     "board": "Amazon Finds Under $25",
+     "repin_id": "251709066671812094",
+     "date": "2026-11-29"
+    }
+   ],
+   "title_added": true,
+   "posted_via": "PinResource/create API"
   }
  ]
 }
