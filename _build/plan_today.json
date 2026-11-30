@@ -1,70 +1,10 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
-   "style": "numbered list",
-   "guide": "coworker-secret-santa-gifts-under-25",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "short"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "stocking-stuffers-under-15",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "gifts-for-grandma-under-50",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "short"
-  },
-  {
-   "style": "numbered list",
-   "guide": "stocking-stuffers-under-15",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "dark quote",
-   "guide": "stocking-stuffers-under-15",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "short"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "teacher-christmas-gifts",
+   "style": "teaser (curiosity gap)",
+   "guide": "last-minute-amazon-gifts-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -72,11 +12,25 @@
     "acc": "#D6234A",
     "card": "#FFE4EC"
    },
-   "format": "wordy"
+   "format": "short",
+   "launch_boost": true
   },
   {
-   "style": "dark quote",
-   "guide": "neighbor-christmas-gifts-under-15",
+   "style": "minimal (big headline)",
+   "guide": "last-minute-amazon-gifts-under-25",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "wordy",
+   "launch_boost": true
+  },
+  {
+   "style": "3-item callout",
+   "guide": "gifts-for-dad-under-50",
    "palette": "midnight navy",
    "colors": {
     "bg": "#14213D",
@@ -87,14 +41,38 @@
    "format": "short"
   },
   {
+   "style": "dark quote",
+   "guide": "gifts-for-him-under-50",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
+   "format": "wordy"
+  },
+  {
    "style": "minimal (big headline)",
-   "guide": "gifts-for-her-under-50",
+   "guide": "gifts-for-him-under-50",
    "palette": "evergreen gold",
    "colors": {
     "bg": "#1F4D3A",
     "ink": "#FFF8EC",
     "acc": "#E0B252",
     "card": "#173B2C"
+   },
+   "format": "short"
+  },
+  {
+   "style": "single-product spotlight",
+   "guide": "gifts-for-mom",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
    },
    "format": "wordy"
   }
