@@ -2446,6 +2446,22 @@
    "note": "bandit slot 6 (guide coworker/Secret Santa -> sister & brother: Secret Santa pins stopped; palette candy pink -> bold white)",
    "title_added": true,
    "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-12-01",
+   "pin_id": "251709066671844365",
+   "board": "Stocking Stuffers Under $15",
+   "image": "canva:DAHchOrUP0s",
+   "canva_url": "https://canva.link/a9k8fzaq0nhp357",
+   "link": "/stocking-stuffers-under-15/",
+   "style": "canva photo pin",
+   "palette": "evergreen gold",
+   "headline": "13 Stocking Stuffers for Adults Under $15",
+   "search_phrase": "stocking stuffers under $15",
+   "title_added": true,
+   "title": "Stocking Stuffers Under $15 for Adults: 13 Cheap Ideas That Won't End Up in a Drawer",
+   "posted_via": "pin/create/button + PinResource/update title",
+   "note": "canva photo pin test #8; 3 picks per click rules; 1st Canva attempt passed check"
   }
  ]
 }
