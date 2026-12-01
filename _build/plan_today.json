@@ -1,9 +1,45 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
-   "style": "teaser (curiosity gap)",
+   "style": "dark quote",
+   "guide": "gifts-for-dad-under-50",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "white-elephant-gifts-under-25",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "minimal (big headline)",
+   "guide": "gifts-for-mom",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "minimal (big headline)",
    "guide": "last-minute-amazon-gifts-under-25",
    "palette": "candy pink",
    "colors": {
@@ -12,67 +48,29 @@
     "acc": "#D6234A",
     "card": "#FFE4EC"
    },
-   "format": "short",
-   "launch_boost": true
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "last-minute-amazon-gifts-under-25",
-   "palette": "evergreen gold",
-   "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "3-item callout",
-   "guide": "gifts-for-dad-under-50",
-   "palette": "midnight navy",
-   "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
-   },
-   "format": "short"
-  },
-  {
-   "style": "dark quote",
-   "guide": "gifts-for-him-under-50",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
    "format": "wordy"
   },
   {
-   "style": "minimal (big headline)",
-   "guide": "gifts-for-him-under-50",
-   "palette": "evergreen gold",
-   "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
-   },
-   "format": "short"
-  },
-  {
    "style": "single-product spotlight",
-   "guide": "gifts-for-mom",
+   "guide": "last-minute-amazon-gifts-under-25",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
     "ink": "#2B2420",
     "acc": "#B5634B",
     "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "dark quote",
+   "guide": "coworker-secret-santa-gifts-under-25",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
    },
    "format": "wordy"
   }
