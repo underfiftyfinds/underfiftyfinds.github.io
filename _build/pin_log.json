@@ -2565,6 +2565,22 @@
    "also_saved_to": [],
    "title_added": true,
    "posted_via": "PinResource/create API"
+  },
+  {
+   "date": "2026-12-02",
+   "pin_id": "251709066671859416",
+   "board": "Amazon Finds Under $25",
+   "image": "canva:DAHcnFjUc7M",
+   "canva_url": "https://canva.link/zolkvtf11otlzdc",
+   "link": "/last-minute-amazon-gifts-under-25/",
+   "style": "canva photo pin",
+   "palette": "midnight navy",
+   "headline": "14 Last-Minute Gifts Under $25",
+   "search_phrase": "last minute christmas gifts",
+   "title_added": true,
+   "title": "Last Minute Christmas Gifts Under $25: 14 Cheap Gift Ideas That Still Ship in Time",
+   "posted_via": "pin/create/button + PinResource/update title",
+   "note": "canva photo pin test #9; first canva pin for last-minute guide; 3 picks per click rules; 1st Canva attempt passed check"
   }
  ]
 }
