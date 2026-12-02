@@ -1,22 +1,22 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
-   "style": "dark quote",
-   "guide": "gifts-for-dad-under-50",
-   "palette": "cream classic",
+   "style": "3-item callout",
+   "guide": "gifts-for-sister-brother-under-30",
+   "palette": "bold white",
    "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
    },
    "format": "short"
   },
   {
    "style": "headline (X under $Y)",
-   "guide": "white-elephant-gifts-under-25",
+   "guide": "gifts-for-dad-under-50",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -25,52 +25,52 @@
     "card": "#FFE4EC"
    },
    "format": "wordy"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "gifts-for-mom",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "last-minute-amazon-gifts-under-25",
-   "palette": "candy pink",
-   "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "last-minute-amazon-gifts-under-25",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
   },
   {
    "style": "dark quote",
-   "guide": "coworker-secret-santa-gifts-under-25",
-   "palette": "candy pink",
+   "guide": "gifts-for-grandma-under-50",
+   "palette": "cream classic",
    "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "3-item callout",
+   "guide": "gifts-for-mom",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "minimal (big headline)",
+   "guide": "gifts-for-sister-brother-under-30",
+   "palette": "christmas red",
+   "colors": {
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
+   },
+   "format": "short"
+  },
+  {
+   "style": "single-product spotlight",
+   "guide": "gifts-for-dad-under-50",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
    },
    "format": "wordy"
   }
