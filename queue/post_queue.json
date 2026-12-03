@@ -1,0 +1,17 @@
+{
+ "note": "Pins waiting for the Mac poster (poster/ufp_poster.py). Public on purpose: no secrets here. Append only; the poster skips ids it already posted.",
+ "items": [
+  {
+   "id": "v2026-12-03-stocking",
+   "type": "video",
+   "board": "Stocking Stuffers Under $15",
+   "title": "Stocking Stuffers Under $15 (13 Cheap Gifts They'll Actually Use)",
+   "description": "Stocking stuffers under $15 that adults actually use: grippy cozy socks, a clip-on book light, pickle birthday candles and 10 more cheap stocking stuffer ideas. Tap to see the full list with links. Affiliate links. #stockingstuffers #stockingstuffersforadults #christmasgiftideas #giftsunder15",
+   "link": "https://underfiftyfinds.github.io/stocking-stuffers-under-15/",
+   "alt_text": "Video: stocking stuffers under $15 - grippy cozy socks, clip-on book light, pickle birthday candles, plus 10 more.",
+   "video_url": "https://underfiftyfinds.github.io/videos/v001_stocking.mp4",
+   "cover_url": "https://underfiftyfinds.github.io/videos/v001_stocking-cover.jpg",
+   "not_before": "2026-12-03T17:55:08+00:00"
+  }
+ ]
+}
