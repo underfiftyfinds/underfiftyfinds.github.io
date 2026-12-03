@@ -7,6 +7,7 @@ minutes (launchd) and posts anything due that it has not posted before.
 
 Commands:
   python3 ~/.underfiftyfinds/ufp_poster.py setup    one-time: App ID + secret (Keychain) and Pinterest login
+  python3 ~/.underfiftyfinds/ufp_poster.py login    redo only the Pinterest login (keeps App ID + secret)
   python3 ~/.underfiftyfinds/ufp_poster.py test     check the login works and list your boards
   python3 ~/.underfiftyfinds/ufp_poster.py run      post anything due now (launchd runs this)
   python3 ~/.underfiftyfinds/ufp_poster.py status   show what has been posted
@@ -25,7 +26,7 @@ LOG = os.path.join(HOME, "poster.log")
 QUEUE_URL = "https://underfiftyfinds.github.io/queue/post_queue.json"
 API = "https://api.pinterest.com/v5"
 REDIRECT = "https://underfiftyfinds.github.io/oauth/"
-SCOPES = "boards:read,pins:read,pins:write,user_accounts:read"
+SCOPES = "boards:read,boards:write,pins:read,pins:write,user_accounts:read"
 KC_SERVICE = "underfiftyfinds-pinterest"
 EXPECTED_USER = "underfiftyfinds"
 
@@ -151,6 +152,10 @@ def download(url, dest):
 
 
 def post_video(item, board_id):
+    cache = load(os.path.join(HOME, "media.json"), {})
+    mid = cache.get(item["id"])
+    if mid and api("GET", f"/media/{mid}").get("status") == "succeeded":
+        return {"source_type": "video_id", "media_id": mid, "cover_image_url": item["cover_url"]}
     reg = api("POST", "/media", {"media_type": "video"})
     with tempfile.TemporaryDirectory() as d:
         f = os.path.join(d, "v.mp4")
@@ -162,6 +167,8 @@ def post_video(item, board_id):
         if code not in (200, 201, 204):
             raise RuntimeError(f"video upload failed ({code}): {body[:300]}")
     mid = reg["media_id"]
+    cache[item["id"]] = mid
+    save(os.path.join(HOME, "media.json"), cache)
     for _ in range(40):  # up to ~10 minutes
         st = api("GET", f"/media/{mid}").get("status")
         if st == "succeeded":
@@ -186,6 +193,14 @@ def cmd_setup():
     cfg["app_id"] = app_id
     save(CONFIG, cfg)
     kc_set("app_secret", secret)
+    cmd_login(app_id)
+    print("\nAll set. The poster will now run by itself every 30 minutes while your Mac is awake.")
+
+
+def cmd_login(app_id=None):
+    app_id = app_id or load(CONFIG, {}).get("app_id", "")
+    if not app_id:
+        sys.exit("Run setup first.")
     url = "https://www.pinterest.com/oauth/?" + urllib.parse.urlencode(
         {"client_id": app_id, "redirect_uri": REDIRECT, "response_type": "code", "scope": SCOPES, "state": "ufp"})
     print("\n2) Your browser will open Pinterest. Make sure it says Under Fifty Finds, then click 'Give access'.")
@@ -195,7 +210,6 @@ def cmd_setup():
     code = input("   Paste the code here and press Enter: ").strip()
     token_request({"grant_type": "authorization_code", "code": code, "redirect_uri": REDIRECT})
     cmd_test()
-    print("\nAll set. The poster will now run by itself every 30 minutes while your Mac is awake.")
 
 
 def cmd_test():
@@ -253,5 +267,5 @@ def cmd_status():
 
 
 if __name__ == "__main__":
-    {"setup": cmd_setup, "test": cmd_test, "run": cmd_run, "status": cmd_status}.get(
+    {"setup": cmd_setup, "login": cmd_login, "test": cmd_test, "run": cmd_run, "status": cmd_status}.get(
         (sys.argv[1:] or ["status"])[0], lambda: print(__doc__))()
