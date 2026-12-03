@@ -2584,7 +2584,7 @@
   },
   {
    "date": "2026-12-03",
-   "pin_id": null,
+   "pin_id": "251709066671871686",
    "board": "Stocking Stuffers Under $15",
    "image": "videos/v001_stocking-cover.jpg",
    "video": "videos/v001_stocking.mp4",
@@ -2595,7 +2595,9 @@
    "headline": "Stocking stuffers under $15",
    "title_added": true,
    "via": "api-queue",
-   "queue_id": "v2026-12-03-stocking"
+   "queue_id": "v2026-12-03-stocking",
+   "title": "Stocking Stuffers Under $15 (13 Cheap Gifts They'll Actually Use)",
+   "hook_type": "number"
   }
  ]
 }
