@@ -1,33 +1,9 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
-   "style": "3-item callout",
-   "guide": "gifts-for-sister-brother-under-30",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "short"
-  },
-  {
    "style": "headline (X under $Y)",
-   "guide": "gifts-for-dad-under-50",
-   "palette": "candy pink",
-   "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "dark quote",
    "guide": "gifts-for-grandma-under-50",
    "palette": "cream classic",
    "colors": {
@@ -39,8 +15,20 @@
    "format": "short"
   },
   {
-   "style": "3-item callout",
+   "style": "teaser (curiosity gap)",
    "guide": "gifts-for-mom",
+   "palette": "christmas red",
+   "colors": {
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "numbered list",
+   "guide": "gift-basket-ideas",
    "palette": "evergreen gold",
    "colors": {
     "bg": "#1F4D3A",
@@ -48,11 +36,23 @@
     "acc": "#E0B252",
     "card": "#173B2C"
    },
+   "format": "short"
+  },
+  {
+   "style": "teaser (curiosity gap)",
+   "guide": "gifts-for-sister-brother-under-30",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
    "format": "wordy"
   },
   {
-   "style": "minimal (big headline)",
-   "guide": "gifts-for-sister-brother-under-30",
+   "style": "single-product spotlight",
+   "guide": "neighbor-christmas-gifts-under-15",
    "palette": "christmas red",
    "colors": {
     "bg": "#B3202A",
@@ -63,14 +63,14 @@
    "format": "short"
   },
   {
-   "style": "single-product spotlight",
-   "guide": "gifts-for-dad-under-50",
-   "palette": "evergreen gold",
+   "style": "minimal (big headline)",
+   "guide": "white-elephant-gifts-under-25",
+   "palette": "midnight navy",
    "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
+    "bg": "#14213D",
+    "ink": "#FFFFFF",
+    "acc": "#FCA311",
+    "card": "#1E2F55"
    },
    "format": "wordy"
   }
