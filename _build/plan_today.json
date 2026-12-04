@@ -1,10 +1,48 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
+   "style": "teaser (curiosity gap)",
+   "guide": "new-years-eve-party-finds-under-25",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
+   "format": "short",
+   "launch_boost": true
+  },
+  {
+   "style": "numbered list",
+   "guide": "new-years-eve-party-finds-under-25",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
+   "format": "wordy",
+   "launch_boost": true
+  },
+  {
+   "style": "minimal (big headline)",
+   "guide": "gifts-for-her-under-50",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "short"
+  },
+  {
    "style": "headline (X under $Y)",
-   "guide": "gifts-for-grandma-under-50",
+   "guide": "neighbor-christmas-gifts-under-15",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -12,23 +50,11 @@
     "acc": "#B5634B",
     "card": "#FFFDF9"
    },
-   "format": "short"
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "gifts-for-mom",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
    "format": "wordy"
   },
   {
-   "style": "numbered list",
-   "guide": "gift-basket-ideas",
+   "style": "dark quote",
+   "guide": "teacher-christmas-gifts",
    "palette": "evergreen gold",
    "colors": {
     "bg": "#1F4D3A",
@@ -39,38 +65,14 @@
    "format": "short"
   },
   {
-   "style": "teaser (curiosity gap)",
-   "guide": "gifts-for-sister-brother-under-30",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy"
-  },
-  {
    "style": "single-product spotlight",
-   "guide": "neighbor-christmas-gifts-under-15",
-   "palette": "christmas red",
+   "guide": "gifts-for-her-under-50",
+   "palette": "candy pink",
    "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "short"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "white-elephant-gifts-under-25",
-   "palette": "midnight navy",
-   "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
    },
    "format": "wordy"
   }
