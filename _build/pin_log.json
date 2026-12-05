@@ -2839,6 +2839,22 @@
    "note": "extra video pin, queued for the Mac poster",
    "also_saved_to": [],
    "title_added": true
+  },
+  {
+   "date": "2026-12-05",
+   "pin_id": "251709066671900174",
+   "board": "White Elephant Gift Ideas",
+   "image": "canva:DAHc5UhSXYE",
+   "canva_url": "https://canva.link/x4hypxqd01vhqu5",
+   "link": "/white-elephant-gifts-under-25/",
+   "style": "canva photo pin",
+   "palette": "evergreen gold",
+   "headline": "15 Funny White Elephant Gifts Under $25",
+   "search_phrase": "white elephant gift ideas",
+   "title_added": true,
+   "title": "Funny White Elephant Gift Ideas Under $25: 15 Cheap Gifts That Get Stolen First",
+   "posted_via": "pin/create/button + PinResource/update title",
+   "note": "canva photo pin test #11; 3 picks + '+12 more' per click rules; 1st Canva attempt passed the check"
   }
  ]
 }
