@@ -1880,76 +1880,187 @@
     "midnight navy": 0.167,
     "bold white": 0.167
    }
+  },
+  {
+   "date": "2026-12-05",
+   "mode": "exploring (not enough clicks yet)",
+   "plan": [
+    {
+     "style": "minimal (big headline)",
+     "guide": "new-years-eve-party-finds-under-25",
+     "palette": "candy pink",
+     "colors": {
+      "bg": "#F7C6D4",
+      "ink": "#3A1020",
+      "acc": "#D6234A",
+      "card": "#FFE4EC"
+     },
+     "format": "short"
+    },
+    {
+     "style": "headline (X under $Y)",
+     "guide": "teacher-christmas-gifts",
+     "palette": "candy pink",
+     "colors": {
+      "bg": "#F7C6D4",
+      "ink": "#3A1020",
+      "acc": "#D6234A",
+      "card": "#FFE4EC"
+     },
+     "format": "wordy"
+    },
+    {
+     "style": "dark quote",
+     "guide": "teacher-christmas-gifts",
+     "palette": "cream classic",
+     "colors": {
+      "bg": "#F4EDE4",
+      "ink": "#2B2420",
+      "acc": "#B5634B",
+      "card": "#FFFDF9"
+     },
+     "format": "short"
+    },
+    {
+     "style": "headline (X under $Y)",
+     "guide": "teacher-christmas-gifts",
+     "palette": "christmas red",
+     "colors": {
+      "bg": "#B3202A",
+      "ink": "#FFF7EE",
+      "acc": "#F2C14E",
+      "card": "#8E1820"
+     },
+     "format": "wordy"
+    },
+    {
+     "style": "teaser (curiosity gap)",
+     "guide": "teacher-christmas-gifts",
+     "palette": "christmas red",
+     "colors": {
+      "bg": "#B3202A",
+      "ink": "#FFF7EE",
+      "acc": "#F2C14E",
+      "card": "#8E1820"
+     },
+     "format": "short"
+    },
+    {
+     "style": "dark quote",
+     "guide": "neighbor-christmas-gifts-under-15",
+     "palette": "midnight navy",
+     "colors": {
+      "bg": "#14213D",
+      "ink": "#FFFFFF",
+      "acc": "#FCA311",
+      "card": "#1E2F55"
+     },
+     "format": "wordy"
+    }
+   ],
+   "style_share": {
+    "numbered list": 0.143,
+    "dark quote": 0.143,
+    "3-item callout": 0.143,
+    "headline (X under $Y)": 0.143,
+    "single-product spotlight": 0.143,
+    "teaser (curiosity gap)": 0.143,
+    "minimal (big headline)": 0.143
+   },
+   "guide_share": {
+    "gifts-for-him-under-50": 0.07,
+    "stocking-stuffers-under-15": 0.115,
+    "white-elephant-gifts-under-25": 0.132,
+    "gifts-for-mom": 0.088,
+    "teacher-christmas-gifts": 0.088,
+    "gifts-for-dad-under-50": 0.057,
+    "gift-basket-ideas": 0.048,
+    "coworker-secret-santa-gifts-under-25": 0.048,
+    "gifts-for-her-under-50": 0.048,
+    "gifts-for-grandma-under-50": 0.044,
+    "neighbor-christmas-gifts-under-15": 0.057,
+    "gifts-for-sister-brother-under-30": 0.048,
+    "last-minute-amazon-gifts-under-25": 0.088,
+    "new-years-eve-party-finds-under-25": 0.066
+   },
+   "palette_share": {
+    "cream classic": 0.167,
+    "christmas red": 0.167,
+    "evergreen gold": 0.167,
+    "candy pink": 0.167,
+    "midnight navy": 0.167,
+    "bold white": 0.167
+   }
   }
  ],
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "mode": "exploring (not enough clicks yet)",
- "total_pins": 157,
- "total_impressions": 2744,
- "total_clicks": 6,
+ "total_pins": 164,
+ "total_impressions": 3209,
+ "total_clicks": 8,
  "styles": {
   "canva photo pin": {
    "pins": 10,
-   "impressions": 21,
+   "impressions": 24,
    "clicks": 0,
    "saves": 0,
-   "post_mean": 0.0045,
+   "post_mean": 0.00444,
    "post_lo": 0,
-   "post_hi": 0.01188
+   "post_hi": 0.01172
   },
   "numbered list": {
-   "pins": 34,
-   "impressions": 1608,
+   "pins": 35,
+   "impressions": 1903,
    "clicks": 1,
    "saves": 22,
-   "post_mean": 0.00111,
+   "post_mean": 0.00095,
    "post_lo": 0,
-   "post_hi": 0.00239
+   "post_hi": 0.00206
   },
   "dark quote": {
-   "pins": 20,
-   "impressions": 155,
+   "pins": 21,
+   "impressions": 254,
    "clicks": 2,
    "saves": 3,
-   "post_mean": 0.00843,
-   "post_lo": 0.00047,
-   "post_hi": 0.01639
+   "post_mean": 0.00659,
+   "post_lo": 0.00036,
+   "post_hi": 0.01283
   },
   "3-item callout": {
    "pins": 16,
-   "impressions": 241,
+   "impressions": 252,
    "clicks": 0,
    "saves": 7,
-   "post_mean": 0.00226,
+   "post_mean": 0.00221,
    "post_lo": 0,
-   "post_hi": 0.00598
+   "post_hi": 0.00583
   },
   "headline (X under $Y)": {
-   "pins": 38,
-   "impressions": 563,
-   "clicks": 3,
+   "pins": 40,
+   "impressions": 610,
+   "clicks": 5,
    "saves": 15,
-   "post_mean": 0.00524,
-   "post_lo": 0.00094,
-   "post_hi": 0.00953
+   "post_mean": 0.0074,
+   "post_lo": 0.00245,
+   "post_hi": 0.01235
   },
   "single-product spotlight": {
-   "pins": 21,
-   "impressions": 66,
+   "pins": 22,
+   "impressions": 69,
    "clicks": 0,
    "saves": 6,
-   "post_mean": 0.00375,
+   "post_mean": 0.0037,
    "post_lo": 0,
-   "post_hi": 0.00988
+   "post_hi": 0.00977
   },
   "teaser (curiosity gap)": {
-   "pins": 17,
-   "impressions": 84,
+   "pins": 18,
+   "impressions": 91,
    "clicks": 0,
    "saves": 5,
-   "post_mean": 0.00351,
+   "post_mean": 0.00342,
    "post_lo": 0,
-   "post_hi": 0.00926
+   "post_hi": 0.00904
   },
   "minimal (big headline)": {
    "pins": 0,
@@ -1964,30 +2075,30 @@
  "guides": {
   "gifts-for-him-under-50": {
    "pins": 12,
-   "impressions": 169,
+   "impressions": 174,
    "clicks": 1,
    "saves": 1,
-   "post_mean": 0.00541,
+   "post_mean": 0.00533,
    "post_lo": 0,
-   "post_hi": 0.01167
+   "post_hi": 0.01151
   },
   "stocking-stuffers-under-15": {
    "pins": 39,
-   "impressions": 871,
-   "clicks": 2,
+   "impressions": 917,
+   "clicks": 4,
    "saves": 20,
-   "post_mean": 0.0028,
-   "post_lo": 0.00015,
-   "post_hi": 0.00545
+   "post_mean": 0.00447,
+   "post_lo": 0.00119,
+   "post_hi": 0.00775
   },
   "white-elephant-gifts-under-25": {
-   "pins": 23,
-   "impressions": 1487,
+   "pins": 25,
+   "impressions": 1867,
    "clicks": 3,
    "saves": 13,
-   "post_mean": 0.00237,
-   "post_lo": 0.00042,
-   "post_hi": 0.00432
+   "post_mean": 0.00193,
+   "post_lo": 0.00035,
+   "post_hi": 0.00352
   },
   "gifts-for-mom": {
    "pins": 18,
@@ -1999,76 +2110,76 @@
    "post_hi": 0.01055
   },
   "teacher-christmas-gifts": {
-   "pins": 11,
-   "impressions": 51,
+   "pins": 12,
+   "impressions": 61,
    "clicks": 0,
    "saves": 0,
-   "post_mean": 0.00397,
+   "post_mean": 0.00382,
    "post_lo": 0,
-   "post_hi": 0.01047
+   "post_hi": 0.01007
   },
   "gifts-for-dad-under-50": {
    "pins": 8,
-   "impressions": 27,
+   "impressions": 28,
    "clicks": 0,
    "saves": 0,
-   "post_mean": 0.00439,
+   "post_mean": 0.00437,
    "post_lo": 0,
-   "post_hi": 0.01157
+   "post_hi": 0.01152
   },
   "gift-basket-ideas": {
    "pins": 4,
-   "impressions": 10,
+   "impressions": 14,
    "clicks": 0,
    "saves": 3,
-   "post_mean": 0.00474,
+   "post_mean": 0.00465,
    "post_lo": 0,
-   "post_hi": 0.0125
+   "post_hi": 0.01227
   },
   "coworker-secret-santa-gifts-under-25": {
    "pins": 9,
-   "impressions": 30,
+   "impressions": 38,
    "clicks": 0,
    "saves": 4,
-   "post_mean": 0.00433,
+   "post_mean": 0.00418,
    "post_lo": 0,
-   "post_hi": 0.01142
+   "post_hi": 0.01104
   },
   "gifts-for-her-under-50": {
    "pins": 6,
-   "impressions": 4,
+   "impressions": 6,
    "clicks": 0,
    "saves": 0,
+   "post_mean": 0.00483,
+   "post_lo": 0,
+   "post_hi": 0.01274
+  },
+  "gifts-for-grandma-under-50": {
+   "pins": 7,
+   "impressions": 18,
+   "clicks": 0,
+   "saves": 0,
+   "post_mean": 0.00457,
+   "post_lo": 0,
+   "post_hi": 0.01204
+  },
+  "neighbor-christmas-gifts-under-15": {
+   "pins": 6,
+   "impressions": 4,
+   "clicks": 0,
+   "saves": 2,
    "post_mean": 0.00488,
    "post_lo": 0,
    "post_hi": 0.01286
   },
-  "gifts-for-grandma-under-50": {
-   "pins": 7,
-   "impressions": 13,
-   "clicks": 0,
-   "saves": 0,
-   "post_mean": 0.00467,
-   "post_lo": 0,
-   "post_hi": 0.01232
-  },
-  "neighbor-christmas-gifts-under-15": {
-   "pins": 5,
-   "impressions": 1,
-   "clicks": 0,
-   "saves": 2,
-   "post_mean": 0.00495,
-   "post_lo": 0,
-   "post_hi": 0.01305
-  },
   "gifts-for-sister-brother-under-30": {
    "pins": 5,
-   "impressions": 10,
+   "impressions": 11,
    "clicks": 0,
    "saves": 2,
-   "post_mean": 0.00474,
+   "post_mean": 0.00472,
    "post_lo": 0,
-   "post_hi": 0.0125
+   "post_hi": 0.01244
   },
   "last-minute-amazon-gifts-under-25": {
    "pins": 4,
@@ -2080,7 +2191,7 @@
    "post_hi": 0.01268
   },
   "new-years-eve-party-finds-under-25": {
-   "pins": 0,
+   "pins": 2,
    "impressions": 0,
    "clicks": 0,
    "saves": 0,
@@ -2132,34 +2243,8 @@
  },
  "today": [
   {
-   "style": "teaser (curiosity gap)",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "short",
-   "launch_boost": true
-  },
-  {
-   "style": "numbered list",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
    "style": "minimal (big headline)",
-   "guide": "gifts-for-her-under-50",
+   "guide": "new-years-eve-party-finds-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -2171,31 +2256,7 @@
   },
   {
    "style": "headline (X under $Y)",
-   "guide": "neighbor-christmas-gifts-under-15",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "dark quote",
    "guide": "teacher-christmas-gifts",
-   "palette": "evergreen gold",
-   "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
-   },
-   "format": "short"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "gifts-for-her-under-50",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -2204,62 +2265,110 @@
     "card": "#FFE4EC"
    },
    "format": "wordy"
+  },
+  {
+   "style": "dark quote",
+   "guide": "teacher-christmas-gifts",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "teacher-christmas-gifts",
+   "palette": "christmas red",
+   "colors": {
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "teaser (curiosity gap)",
+   "guide": "teacher-christmas-gifts",
+   "palette": "christmas red",
+   "colors": {
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
+   },
+   "format": "short"
+  },
+  {
+   "style": "dark quote",
+   "guide": "neighbor-christmas-gifts-under-15",
+   "palette": "midnight navy",
+   "colors": {
+    "bg": "#14213D",
+    "ink": "#FFFFFF",
+    "acc": "#FCA311",
+    "card": "#1E2F55"
+   },
+   "format": "wordy"
   }
  ],
  "palettes": {
   "cream classic": {
-   "pins": 85,
-   "impressions": 2590,
-   "clicks": 6,
+   "pins": 86,
+   "impressions": 3031,
+   "clicks": 8,
    "saves": 45,
-   "post_mean": 0.00251,
-   "post_lo": 0.00095,
-   "post_hi": 0.00407
+   "post_mean": 0.00278,
+   "post_lo": 0.00126,
+   "post_hi": 0.00431
   },
   "christmas red": {
    "pins": 18,
-   "impressions": 23,
+   "impressions": 27,
    "clicks": 0,
    "saves": 4,
-   "post_mean": 0.00446,
+   "post_mean": 0.00439,
    "post_lo": 0,
-   "post_hi": 0.01178
+   "post_hi": 0.01157
   },
   "evergreen gold": {
-   "pins": 20,
-   "impressions": 49,
+   "pins": 21,
+   "impressions": 59,
    "clicks": 0,
    "saves": 4,
-   "post_mean": 0.004,
+   "post_mean": 0.00385,
    "post_lo": 0,
-   "post_hi": 0.01055
+   "post_hi": 0.01015
   },
   "candy pink": {
-   "pins": 11,
-   "impressions": 23,
+   "pins": 13,
+   "impressions": 27,
    "clicks": 0,
    "saves": 2,
-   "post_mean": 0.00446,
+   "post_mean": 0.00439,
    "post_lo": 0,
-   "post_hi": 0.01178
+   "post_hi": 0.01157
   },
   "midnight navy": {
-   "pins": 13,
-   "impressions": 23,
+   "pins": 14,
+   "impressions": 25,
    "clicks": 0,
    "saves": 1,
-   "post_mean": 0.00446,
+   "post_mean": 0.00442,
    "post_lo": 0,
-   "post_hi": 0.01178
+   "post_hi": 0.01167
   },
   "bold white": {
-   "pins": 10,
-   "impressions": 30,
+   "pins": 12,
+   "impressions": 34,
    "clicks": 0,
    "saves": 2,
-   "post_mean": 0.00433,
+   "post_mean": 0.00426,
    "post_lo": 0,
-   "post_hi": 0.01142
+   "post_hi": 0.01123
   }
  },
  "palette_share": {
@@ -2272,22 +2381,22 @@
  },
  "formats": {
   "short": {
-   "pins": 33,
-   "impressions": 56,
+   "pins": 36,
+   "impressions": 68,
    "clicks": 0,
    "saves": 6,
-   "post_mean": 0.00389,
+   "post_mean": 0.00372,
    "post_lo": 0,
-   "post_hi": 0.01027
+   "post_hi": 0.00981
   },
   "wordy": {
-   "pins": 43,
-   "impressions": 637,
+   "pins": 46,
+   "impressions": 902,
    "clicks": 1,
    "saves": 16,
-   "post_mean": 0.00239,
+   "post_mean": 0.00181,
    "post_lo": 0,
-   "post_hi": 0.00516
+   "post_hi": 0.00392
   }
  }
 }

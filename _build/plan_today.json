@@ -1,36 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "mode": "exploring (not enough clicks yet)",
  "plan": [
   {
-   "style": "teaser (curiosity gap)",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "short",
-   "launch_boost": true
-  },
-  {
-   "style": "numbered list",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
    "style": "minimal (big headline)",
-   "guide": "gifts-for-her-under-50",
+   "guide": "new-years-eve-party-finds-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -42,7 +16,19 @@
   },
   {
    "style": "headline (X under $Y)",
-   "guide": "neighbor-christmas-gifts-under-15",
+   "guide": "teacher-christmas-gifts",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "dark quote",
+   "guide": "teacher-christmas-gifts",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -50,29 +36,41 @@
     "acc": "#B5634B",
     "card": "#FFFDF9"
    },
+   "format": "short"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "teacher-christmas-gifts",
+   "palette": "christmas red",
+   "colors": {
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
+   },
    "format": "wordy"
   },
   {
-   "style": "dark quote",
+   "style": "teaser (curiosity gap)",
    "guide": "teacher-christmas-gifts",
-   "palette": "evergreen gold",
+   "palette": "christmas red",
    "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
+    "bg": "#B3202A",
+    "ink": "#FFF7EE",
+    "acc": "#F2C14E",
+    "card": "#8E1820"
    },
    "format": "short"
   },
   {
-   "style": "single-product spotlight",
-   "guide": "gifts-for-her-under-50",
-   "palette": "candy pink",
+   "style": "dark quote",
+   "guide": "neighbor-christmas-gifts-under-15",
+   "palette": "midnight navy",
    "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
+    "bg": "#14213D",
+    "ink": "#FFFFFF",
+    "acc": "#FCA311",
+    "card": "#1E2F55"
    },
    "format": "wordy"
   }
