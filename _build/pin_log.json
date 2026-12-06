@@ -3099,6 +3099,22 @@
    "note": "extra video pin, queued for the Mac poster",
    "also_saved_to": [],
    "title_added": true
+  },
+  {
+   "date": "2026-12-06",
+   "pin_id": "251709066671912352",
+   "board": "Stocking Stuffers Under $15",
+   "image": "canva:DAHc_EOBGgw",
+   "canva_url": "https://canva.link/uwahanwf187t2nl",
+   "link": "/stocking-stuffers-under-15/",
+   "style": "canva photo pin",
+   "palette": "bold white",
+   "headline": "13 Cozy Stocking Stuffers Under $15",
+   "search_phrase": "stocking stuffers under $15",
+   "title_added": true,
+   "title": "Stocking Stuffers Under $15 for Adults: 13 Cozy Gifts They'll Actually Use",
+   "posted_via": "pin/create/button + PinResource/update title",
+   "note": "canva photo pin test #12; 3 picks + '+10 more' per click rules; 1st Canva attempt passed the check"
   }
  ]
 }
