@@ -1,70 +1,10 @@
 {
  "date": "2026-12-06",
- "mode": "exploring (not enough clicks yet)",
+ "mode": "exploring (under 10 clicks: styles/palettes/formats follow reach, guides follow trends)",
  "plan": [
   {
-   "style": "headline (X under $Y)",
-   "guide": "stocking-stuffers-under-15",
-   "palette": "candy pink",
-   "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
-   },
-   "format": "short"
-  },
-  {
    "style": "single-product spotlight",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "neighbor-christmas-gifts-under-15",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "candy pink",
-   "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "stocking-stuffers-under-15",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "gifts-for-him-under-50",
+   "guide": "gifts-for-mom",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
