@@ -1,10 +1,84 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "mode": "exploring (under 10 clicks: styles/palettes/formats follow reach, guides follow trends)",
  "plan": [
   {
-   "style": "single-product spotlight",
+   "style": "headline (X under $Y)",
+   "guide": "vision-board-supplies-under-25",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "short",
+   "launch_boost": true
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "vision-board-supplies-under-25",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "short",
+   "launch_boost": true
+  },
+  {
+   "style": "numbered list",
+   "guide": "vision-board-supplies-under-25",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "numbered list",
+   "guide": "vision-board-supplies-under-25",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "numbered list",
    "guide": "gifts-for-mom",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "numbered list",
+   "guide": "gifts-for-sister-brother-under-30",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "numbered list",
+   "guide": "last-minute-amazon-gifts-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
