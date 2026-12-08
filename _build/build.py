@@ -11,6 +11,15 @@ HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <header class="site"><div class="wrap"><a class="logo" href="/">Under <span>Fifty</span> Finds</a>
 <nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
 <main class="wrap">"""
+import datetime as _dt
+def SHIP():
+    """Holiday delivery nudge, shown on guide pages through Dec 22 only."""
+    d = _dt.date.today()
+    if _dt.date(d.year, 11, 20) <= d <= _dt.date(d.year, 12, 22):
+        return ("<p class='ship-tip'><strong>Ordering for Christmas?</strong> Most picks here still arrive in time with Prime. "
+                "Check the delivery date on Amazon, and tip: adding a gift to your cart now saves it while you decide.</p>")
+    return ""
+
 DISC = '<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. This page contains affiliate links, so if you buy through them I may earn a small commission at no extra cost to you. Prices change often; check Amazon for the current price.</p>'
 FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <a href="/privacy/">Privacy policy</a>.</div></footer></body></html>"""
 
@@ -48,7 +57,7 @@ def link(item, tag):
 
 def build_guide(g):
     out = [HEAD.format(title=html.escape(g["title"]) + " | Under Fifty Finds", desc=html.escape(g["desc"]), og=og_tags(g["title"], g["desc"], g["slug"]))]
-    out.append(f"<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p><p class='finder-tip'>Shopping for more than one person? <a href='/gift-finder/'>Use the Gift Finder</a>: every pick in one place, sorted by who and budget.</p>{DISC}")
+    out.append(f"<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p><p class='finder-tip'>Shopping for more than one person? <a href='/gift-finder/'>Use the Gift Finder</a>: every pick in one place, sorted by who and budget.</p>{SHIP()}{DISC}")
     n = 0
     for sec in g["sections"]:
         out.append(f"<h2>{html.escape(sec['name'])}</h2><p class='section-note'>{html.escape(sec['note'])}</p>")
