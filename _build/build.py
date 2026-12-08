@@ -74,7 +74,7 @@ def build_guide(g):
 WHO = {"gifts-for-him-under-50": "Him", "stocking-stuffers-under-15": "Stocking stuffers", "white-elephant-gifts-under-25": "White elephant",
        "gifts-for-mom": "Mom", "teacher-christmas-gifts": "Teachers", "gifts-for-dad-under-50": "Dad", "gift-basket-ideas": "Gift baskets",
        "coworker-secret-santa-gifts-under-25": "Coworkers & Secret Santa", "gifts-for-her-under-50": "Her", "gifts-for-grandma-under-50": "Grandma",
-       "neighbor-christmas-gifts-under-15": "Neighbors", "gifts-for-sister-brother-under-30": "Sister & brother", "last-minute-amazon-gifts-under-25": "Last-minute", "new-years-eve-party-finds-under-25": "New Year's Eve", "vision-board-supplies-under-25": "Vision board"}
+       "neighbor-christmas-gifts-under-15": "Neighbors", "gifts-for-sister-brother-under-30": "Sister & brother", "last-minute-amazon-gifts-under-25": "Last-minute", "new-years-eve-party-finds-under-25": "New Year's Eve", "vision-board-supplies-under-25": "Vision board", "viral-amazon-finds-under-50": "Viral finds"}
 
 def build_finder(guides):
     """One page with every pick from every guide, filterable by who it's for and budget."""

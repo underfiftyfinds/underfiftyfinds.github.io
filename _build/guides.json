@@ -1730,5 +1730,124 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "viral-amazon-finds-under-50",
+  "tag": "underfifty-finds-20",
+  "title": "Viral Amazon Finds Under $50: 15 TikTok-Famous Gifts Worth the Hype",
+  "desc": "Viral Amazon finds under $50 that TikTok made famous: the Owala FreeSip, Stanley Quencher, Mighty Patch, The Pink Stuff, Laneige Lip Sleeping Mask, COSRX snail mucin, a heatless curl set and more gifts people actually ask for.",
+  "h1": "Viral Amazon Finds Under $50",
+  "lede": "The TikTok-famous products people already know by name, which makes them some of the safest gifts you can buy. Every pick here is a real, findable brand-name item with thousands of reviews, not a knockoff. Prices change often, so check the current price on Amazon.",
+  "card": "Owala, Stanley, Mighty Patch, The Pink Stuff and the other viral picks people actually want.",
+  "sections": [
+   {
+    "name": "Sips and carry-alongs",
+    "note": "The cups and bottles that took over everyone's feed.",
+    "items": [
+     {
+      "name": "Owala FreeSip water bottle (24 oz)",
+      "tier": "Under $30",
+      "search": "Owala FreeSip 24 oz insulated stainless steel water bottle",
+      "why": "The bottle that made hydration a personality. Sip through the straw or tilt to swig, and it comes in dozens of colorways."
+     },
+     {
+      "name": "Stanley Quencher tumbler (30 oz)",
+      "tier": "Under $50",
+      "search": "Stanley Quencher H2.0 FlowState tumbler 30 oz",
+      "why": "Still the cup everyone recognizes. Fits a car cup holder and keeps ice for hours."
+     },
+     {
+      "name": "Tiny ice cube trays",
+      "tier": "Under $15",
+      "search": "silicone mini ice cube trays crushed ice small cubes",
+      "why": "The little nugget-style cubes from every pretty iced-coffee video. A fun add-on gift for coffee lovers."
+     }
+    ]
+   },
+   {
+    "name": "Beauty and self-care",
+    "note": "Skincare and hair picks with cult followings.",
+    "items": [
+     {
+      "name": "Mighty Patch Original pimple patches",
+      "tier": "Under $15",
+      "search": "Hero Cosmetics Mighty Patch Original 36 count",
+      "why": "The original viral pimple patch. Stick one on at night and the spot is flatter by morning."
+     },
+     {
+      "name": "Laneige Lip Sleeping Mask",
+      "tier": "Under $25",
+      "search": "LANEIGE Lip Sleeping Mask Berry",
+      "why": "The jar of lip balm on every nightstand on TikTok. Thick, glossy and smells like berries."
+     },
+     {
+      "name": "COSRX Snail Mucin essence",
+      "tier": "Under $25",
+      "search": "COSRX Advanced Snail 96 Mucin Power Essence",
+      "why": "Sounds weird, works great. A lightweight hydrating essence with a huge fan base."
+     },
+     {
+      "name": "Medicube Zero Pore Pads",
+      "tier": "Under $30",
+      "search": "medicube Zero Pore Pad 2.0",
+      "why": "Toner pads that went viral for smoothing skin texture. An easy skincare gift for teens and adults."
+     },
+     {
+      "name": "Kitsch heatless curl set",
+      "tier": "Under $20",
+      "search": "Kitsch satin heatless curling rod headband",
+      "why": "Sleep in it, wake up with bouncy curls and no heat damage. The heatless curl trend in one box."
+     },
+     {
+      "name": "e.l.f. Power Grip Primer",
+      "tier": "Under $15",
+      "search": "e.l.f. Power Grip Primer",
+      "why": "The cheap primer that beauty TikTok keeps comparing to pricey brands. Makeup actually stays put."
+     }
+    ]
+   },
+   {
+    "name": "Home, cleaning and cozy",
+    "note": "The before-and-after stars of #cleantok and cozy-season videos.",
+    "items": [
+     {
+      "name": "The Pink Stuff cleaning paste",
+      "tier": "Under $10",
+      "search": "The Pink Stuff Miracle Cleaning Paste",
+      "why": "The pink paste from every satisfying cleaning video. Takes grime off stovetops, pans and sneakers."
+     },
+     {
+      "name": "Scrub Daddy sponge set",
+      "tier": "Under $15",
+      "search": "Scrub Daddy original sponge 3 pack",
+      "why": "The smiley-face sponge that gets firm in cold water and soft in warm. Weirdly fun to give."
+     },
+     {
+      "name": "Bedsure fleece throw blanket",
+      "tier": "Under $30",
+      "search": "Bedsure fleece throw blanket",
+      "why": "An inexpensive, ridiculously soft throw that's all over cozy-room videos. Comes in lots of colors."
+     },
+     {
+      "name": "Bamboo expandable drawer organizer",
+      "tier": "Under $40",
+      "search": "bamboo expandable drawer organizer utensil holder",
+      "why": "The drawer makeover from countless organizing videos. Expands to fit and looks instantly tidy."
+     },
+     {
+      "name": "Galaxy star projector",
+      "tier": "Under $40",
+      "search": "galaxy star projector night light bluetooth speaker",
+      "why": "Turns a ceiling into a starry sky. A favorite in teen bedroom setup videos."
+     },
+     {
+      "name": "Electric mini garlic chopper",
+      "tier": "Under $20",
+      "search": "electric mini garlic chopper cordless",
+      "why": "The little gadget from viral cooking clips that minces garlic in seconds. Great for anyone who cooks."
+     }
+    ]
+   }
+  ]
  }
 ]
