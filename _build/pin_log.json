@@ -3394,7 +3394,7 @@
   },
   {
    "date": "2026-12-08",
-   "pin_id": null,
+   "pin_id": "251709066671937433",
    "board": "Amazon Finds Under $25",
    "image": "videos/v006_nye-cover.jpg",
    "link": "/new-years-eve-party-finds-under-25/",
@@ -3408,7 +3408,8 @@
    "via": "api-queue",
    "note": "video pin #6 queued for the Mac poster",
    "also_saved_to": [],
-   "title_added": true
+   "title_added": true,
+   "posted_note": "confirmed posted (found Dec 9 via UserActivityPinsResource)"
   }
  ]
 }

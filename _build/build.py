@@ -74,7 +74,7 @@ def build_guide(g):
 WHO = {"gifts-for-him-under-50": "Him", "stocking-stuffers-under-15": "Stocking stuffers", "white-elephant-gifts-under-25": "White elephant",
        "gifts-for-mom": "Mom", "teacher-christmas-gifts": "Teachers", "gifts-for-dad-under-50": "Dad", "gift-basket-ideas": "Gift baskets",
        "coworker-secret-santa-gifts-under-25": "Coworkers & Secret Santa", "gifts-for-her-under-50": "Her", "gifts-for-grandma-under-50": "Grandma",
-       "neighbor-christmas-gifts-under-15": "Neighbors", "gifts-for-sister-brother-under-30": "Sister & brother", "last-minute-amazon-gifts-under-25": "Last-minute", "new-years-eve-party-finds-under-25": "New Year's Eve", "vision-board-supplies-under-25": "Vision board", "viral-amazon-finds-under-50": "Viral finds"}
+       "neighbor-christmas-gifts-under-15": "Neighbors", "gifts-for-sister-brother-under-30": "Sister & brother", "last-minute-amazon-gifts-under-25": "Last-minute", "new-years-eve-party-finds-under-25": "New Year's Eve", "vision-board-supplies-under-25": "Vision board", "viral-amazon-finds-under-50": "Viral finds", "bedroom-decor-under-50": "Bedroom decor"}
 
 def build_finder(guides):
     """One page with every pick from every guide, filterable by who it's for and budget."""
@@ -118,7 +118,7 @@ def build_home(guides):
     out.append("<div class='guides'>")
     for g in guides:
         out.append(f"<a class='guide' href='/{g['slug']}/'><span class='tag'>Gift guide</span><h3>{html.escape(g['h1'])}</h3><p>{html.escape(g['card'])}</p></a>")
-    for s in ["Bedroom Decor Under $50", "Living Room Decor on a Budget", "Bathroom Decor Under $30"]:
+    for s in ["Living Room Decor on a Budget", "Bathroom Decor Under $30", "Apartment Decor on a Budget"]:
         out.append(f"<div class='guide soon'><span class='tag'>Coming soon</span><h3>{s}</h3></div>")
     out.append("</div>" + DISC + FOOT)
     (ROOT / "index.html").write_text("\n".join(out))
