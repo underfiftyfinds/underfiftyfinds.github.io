@@ -1,10 +1,10 @@
-// Video pin renderer v2.1 (2026-12-03). Usage: node _build/video2.js spec.json out.mp4
+// Video pin renderer v2.2 (2026-12-09: no zoompan jitter, PNG backgrounds, crf 16). Usage: node _build/video2.js spec.json out.mp4
 // Output: out.mp4 (1080x1920 9:16, 30 fps, ~10 s, silent H.264, faststart) + out-cover.jpg (the hook frame = pin cover).
 // Research-based rules (Pinterest + Shopify + Sprout, Dec 2026):
 //  - 9:16 1080x1920 is Pinterest's recommended video size; keep all text inside the middle 2:3 area (y 150-1770) so feed crops never cut it.
 //  - 6-15 s performs best; front-load the promise in the first second (the hook frame is also the cover).
 //  - Most people watch muted: every scene is readable on-screen text, no audio needed.
-//  - Show, don't just tell: one visual per scene, motion on every scene (push-in + the main text slides up/fades in).
+//  - Show, don't just tell: one visual per scene, motion on every scene (the main text slides up/fades in; no zoompan push-in, it jittered).
 // spec: {"palette":{"bg","ink","acc"}, "hook":"Stocking stuffers under $15", "visual":"stocking"|"gift"|"mug"|null,
 //        "picks":["Grippy cozy socks","Clip-on book light","Pickle candles"], "end":"+ 10 more picks", "cta":"See all 13 →"}
 const { chromium } = require(process.env.PW || 'playwright');
@@ -54,26 +54,27 @@ const ff = args => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args])
   const pg = await b.newPage({ viewport: { width: W, height: H } });
   for (let i = 0; i < scenes.length; i++) {
     await pg.setContent(scenes[i].bg); await pg.waitForTimeout(150);
-    await pg.screenshot({ path: `${tmp}/b${i}.jpg`, type: 'jpeg', quality: 92 });
+    await pg.screenshot({ path: `${tmp}/b${i}.png` });
     if (scenes[i].fg) {
       await pg.setContent(scenes[i].fg); await pg.waitForTimeout(150);
       await pg.screenshot({ path: `${tmp}/f${i}.png`, omitBackground: true });
     }
   }
   await b.close();
-  fs.copyFileSync(`${tmp}/b0.jpg`, cover);
+  await (async()=>{ const { execFileSync } = require('child_process'); execFileSync('ffmpeg',['-y','-v','error','-i',`${tmp}/b0.png`,'-q:v','2',cover]); })();
   const list = [];
   scenes.forEach((s, i) => {
     const n = Math.round(s.d * FPS), part = `${tmp}/p${i}.tmp.mp4`, fin = `${tmp}/p${i}.mp4`;
-    const push = `zoompan=z='1+0.0007*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${n}:s=${W}x${H}:fps=${FPS}`;
+    // v2.2: no zoompan push-in. zoompan rounds its crop to whole pixels, which made every frame jitter 1-2 px (looked shaky).
+    const push = `loop=-1:1,trim=duration=${s.d},setpts=N/${FPS}/TB,fps=${FPS}`;
     const fadeBg = `fade=t=in:st=0:d=0.2:color=${P.bg.replace('#', '0x')}`;
-    const enc = ['-frames:v', String(n), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', String(FPS), part];
+    const enc = ['-frames:v', String(n), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', String(FPS), part];
     if (s.fg) {
-      ff(['-i', `${tmp}/b${i}.jpg`, '-loop', '1', '-framerate', String(FPS), '-t', String(s.d), '-i', `${tmp}/f${i}.png`, '-filter_complex',
+      ff(['-framerate', String(FPS), '-i', `${tmp}/b${i}.png`, '-loop', '1', '-framerate', String(FPS), '-t', String(s.d), '-i', `${tmp}/f${i}.png`, '-filter_complex',
         `[0:v]${push},${fadeBg}[b];[1:v]format=rgba,fade=t=in:st=0.12:d=0.35:alpha=1[f];` +
         `[b][f]overlay=x=0:y='if(lt(t,0.12),70,max(0,70-70*(t-0.12)/0.35))':eval=frame,format=yuv420p`, ...enc]);
     } else {
-      ff(['-i', `${tmp}/b${i}.jpg`, '-vf', `${push},${fadeBg},format=yuv420p`, ...enc]);
+      ff(['-framerate', String(FPS), '-i', `${tmp}/b${i}.png`, '-vf', `${push},${fadeBg},format=yuv420p`, ...enc]);
     }
     fs.renameSync(part, fin); list.push(`file '${fin}'`);
   });
