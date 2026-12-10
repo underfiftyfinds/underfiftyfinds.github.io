@@ -1,62 +1,34 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
-   "style": "minimal (big headline)",
-   "guide": "bedroom-decor-under-50",
-   "palette": "candy pink",
+   "style": "headline (X under $Y)",
+   "guide": "gift-basket-ideas",
+   "palette": "midnight navy",
    "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
+    "bg": "#14213D",
+    "ink": "#FFFFFF",
+    "acc": "#FCA311",
+    "card": "#1E2F55"
    },
-   "format": "short",
-   "launch_boost": true
+   "format": "wordy"
+  },
+  {
+   "style": "single-product spotlight",
+   "guide": "gifts-for-dad-under-50",
+   "palette": "midnight navy",
+   "colors": {
+    "bg": "#14213D",
+    "ink": "#FFFFFF",
+    "acc": "#FCA311",
+    "card": "#1E2F55"
+   },
+   "format": "short"
   },
   {
    "style": "headline (X under $Y)",
-   "guide": "bedroom-decor-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "numbered list",
-   "guide": "viral-amazon-finds-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "3-item callout",
-   "guide": "viral-amazon-finds-under-50",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "coworker-secret-santa-gifts-under-25",
+   "guide": "teacher-christmas-gifts",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -67,8 +39,20 @@
    "format": "wordy"
   },
   {
-   "style": "single-product spotlight",
-   "guide": "gifts-for-grandma-under-50",
+   "style": "minimal (big headline)",
+   "guide": "teacher-christmas-gifts",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "teaser (curiosity gap)",
+   "guide": "white-elephant-gifts-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -79,14 +63,26 @@
    "format": "short"
   },
   {
-   "style": "numbered list",
-   "guide": "gifts-for-sister-brother-under-30",
-   "palette": "midnight navy",
+   "style": "single-product spotlight",
+   "guide": "neighbor-christmas-gifts-under-15",
+   "palette": "bold white",
    "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "gift-basket-ideas",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
    },
    "format": "wordy"
   }
