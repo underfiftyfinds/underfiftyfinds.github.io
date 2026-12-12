@@ -1,36 +1,10 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
-   "style": "3-item callout",
-   "guide": "living-room-decor-on-a-budget",
-   "palette": "midnight navy",
-   "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
    "style": "single-product spotlight",
-   "guide": "living-room-decor-on-a-budget",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "gifts-for-sister-brother-under-30",
+   "guide": "gift-basket-ideas",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -41,8 +15,32 @@
    "format": "short"
   },
   {
-   "style": "single-product spotlight",
-   "guide": "neighbor-christmas-gifts-under-15",
+   "style": "minimal (big headline)",
+   "guide": "gifts-for-mom",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "3-item callout",
+   "guide": "gifts-for-dad-under-50",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "dark quote",
+   "guide": "gifts-for-him-under-50",
    "palette": "christmas red",
    "colors": {
     "bg": "#B3202A",
@@ -50,43 +48,43 @@
     "acc": "#F2C14E",
     "card": "#8E1820"
    },
+   "format": "wordy"
+  },
+  {
+   "style": "3-item callout",
+   "guide": "gifts-for-grandma-under-50",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "dark quote",
+   "guide": "viral-amazon-finds-under-50",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
    "format": "short"
   },
   {
    "style": "numbered list",
-   "guide": "teacher-christmas-gifts",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "headline (X under $Y)",
    "guide": "living-room-decor-on-a-budget",
-   "palette": "cream classic",
+   "palette": "evergreen gold",
    "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
    },
-   "format": "wordy"
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "gifts-for-mom",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy"
+   "format": "short"
   }
  ]
 }
