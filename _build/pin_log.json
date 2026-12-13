@@ -4142,6 +4142,22 @@
    "hook_type": "curiosity",
    "via": "api-queue",
    "title_added": true
+  },
+  {
+   "date": "2026-12-13",
+   "pin_id": "251709066671993590",
+   "board": "Vision Board Ideas 2027",
+   "image": "canva:DAHdpOft5KQ",
+   "canva_url": "https://canva.link/v53m0f6o63tjadl",
+   "link": "/vision-board-supplies-under-25/",
+   "style": "canva photo pin",
+   "palette": "midnight navy",
+   "headline": "14 Vision Board Supplies Under $25",
+   "search_phrase": "vision board supplies",
+   "title_added": true,
+   "title": "Vision Board Supplies Under $25: 14 Cheap Finds to Make Your 2027 Board Tonight",
+   "posted_via": "PinResource/create (pin/create/button board picker showed no boards, 4th day)",
+   "note": "canva photo pin test #17; 3 picks + '+11 more' per click rules; 1st Canva attempt passed the check (read-design thumbnail)"
   }
  ]
 }
