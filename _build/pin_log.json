@@ -4131,7 +4131,7 @@
   },
   {
    "date": "2026-12-13",
-   "pin_id": null,
+   "pin_id": "251709066671992400",
    "board": "Vision Board Ideas 2027",
    "image": "videos/v011_visionboard-cover.jpg",
    "link": "/vision-board-supplies-under-25/",
@@ -4141,7 +4141,8 @@
    "headline": "The vision board supply everyone forgets",
    "hook_type": "curiosity",
    "via": "api-queue",
-   "title_added": true
+   "title_added": true,
+   "note": "posted via API queue 2026-12-13 19:09 UTC"
   },
   {
    "date": "2026-12-13",
@@ -4158,6 +4159,95 @@
    "title": "Vision Board Supplies Under $25: 14 Cheap Finds to Make Your 2027 Board Tonight",
    "posted_via": "PinResource/create (pin/create/button board picker showed no boards, 4th day)",
    "note": "canva photo pin test #17; 3 picks + '+11 more' per click rules; 1st Canva attempt passed the check (read-design thumbnail)"
+  },
+  {
+   "board": "Home Decor Under $50",
+   "date": "2026-12-14",
+   "format": "short",
+   "headline": "14 bathroom decor ideas under $30",
+   "image": "pins/pin215_bathroom_headline_white.png",
+   "link": "/bathroom-decor-under-30/",
+   "palette": "bold white",
+   "pin_id": "251709066672004835",
+   "posted_via": "PinResource/create",
+   "search_phrase": "bathroom decor ideas",
+   "style": "headline (X under $Y)",
+   "title": "Bathroom Decor Ideas Under $30: 14 Cheap Finds That Make a Small Bathroom Look Expensive",
+   "title_added": true
+  },
+  {
+   "board": "Home Decor Under $50",
+   "date": "2026-12-14",
+   "format": "short",
+   "headline": "The $20 swap that makes a bathroom look pricier",
+   "image": "pins/pin216_bathroom_teaser_cream.png",
+   "link": "/bathroom-decor-under-30/",
+   "palette": "cream classic",
+   "pin_id": "251709066672004839",
+   "posted_via": "PinResource/create",
+   "search_phrase": "bathroom decor on a budget",
+   "style": "teaser (curiosity gap)",
+   "title": "Bathroom Decor on a Budget: The $20 Swap That Makes a Bathroom Look Pricier (+13 Ideas Under $30)",
+   "title_added": true
+  },
+  {
+   "board": "Apartment Decor on a Budget",
+   "date": "2026-12-14",
+   "format": "wordy",
+   "headline": "Living room decor under $50",
+   "image": "pins/pin217_livingroom_callout_pink.png",
+   "link": "/living-room-decor-on-a-budget/",
+   "palette": "candy pink",
+   "pin_id": "251709066672004842",
+   "posted_via": "PinResource/create",
+   "search_phrase": "living room decor under $50",
+   "style": "3-item callout",
+   "title": "Living Room Decor Under $50: Cordless Brass Lamp, Fringe Throw, Textured Pillow Covers + 11 More",
+   "title_added": true
+  },
+  {
+   "board": "Home Decor Under $50",
+   "date": "2026-12-14",
+   "format": "wordy",
+   "headline": "Bedroom decor ideas under $50",
+   "image": "pins/pin218_bedroom_callout_cream.png",
+   "link": "/bedroom-decor-under-50/",
+   "palette": "cream classic",
+   "pin_id": "251709066672004844",
+   "posted_via": "PinResource/create",
+   "search_phrase": "bedroom decor ideas",
+   "style": "3-item callout",
+   "title": "Bedroom Decor Ideas Under $50: Chunky Knit Throw, Curtain String Lights, Arched Mirror + 11 More",
+   "title_added": true
+  },
+  {
+   "board": "Amazon Finds Under $25",
+   "date": "2026-12-14",
+   "format": "wordy",
+   "headline": "15 viral Amazon finds under $50. Don't skip #5.",
+   "image": "pins/pin219_viral_teaser_cream.png",
+   "link": "/viral-amazon-finds-under-50/",
+   "palette": "cream classic",
+   "pin_id": "251709066672004846",
+   "posted_via": "PinResource/create",
+   "search_phrase": "viral amazon finds",
+   "style": "teaser (curiosity gap)",
+   "title": "Viral Amazon Finds Under $50: Owala, Stanley, The Pink Stuff, Scrub Daddy + 11 More TikTok Faves",
+   "title_added": true
+  },
+  {
+   "board": "Home Decor Under $50",
+   "date": "2026-12-14",
+   "format": "video",
+   "headline": "Bedroom feels blah? Fix it under $50",
+   "hook_type": "problem",
+   "image": "videos/v012_bedroom-cover.jpg",
+   "link": "/bedroom-decor-under-50/",
+   "palette": "candy pink",
+   "pin_id": null,
+   "style": "video pin",
+   "title_added": true,
+   "via": "api-queue"
   }
  ]
 }
