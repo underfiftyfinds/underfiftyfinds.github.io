@@ -147,8 +147,11 @@ def win_probs(table, weights=None, draws=4000, rng=random, cap=None, sampler=Non
                 best, bv = a, v
         wins[best] += 1
     probs = {a: wins[a] / draws for a in arms}
-    # floor so nothing is starved, then renormalize
-    probs = {a: max(p, floor) for a, p in probs.items()}
+    # floor so nothing is starved, then renormalize. floor may be a dict (per-arm floor).
+    # 2026-12-13 review: a flat 10% floor over 18 guides (=180%) flattened every guide to ~4.6%, so 13 out-of-season
+    # Christmas guides kept ~60% of the slots whatever their trend weight. Guides now get a per-guide floor instead.
+    fl = floor if isinstance(floor, dict) else {a: floor for a in arms}
+    probs = {a: max(p, fl.get(a, 0.0)) for a, p in probs.items()}
     s = sum(probs.values())
     probs = {a: p / s for a, p in probs.items()}
     if cap and cap * len(probs) >= 1:
@@ -205,8 +208,11 @@ def main():
     style_sub = {k: style_t[k] for k in PLANNABLE}
     style_p = win_probs(style_sub, rng=rng, cap=MAX_SHARE_EXPLORING, sampler=click_sampler(style_sub, learn_ctr))
     # guides are few and carry deliberate seasonal weights, so they get a looser cap
-    guide_p = win_probs(guide_t, weights={g: tw.get(g, 1.0) for g in guides}, rng=rng, cap=(0.5 if cap else None),
-                        sampler=click_sampler(guide_t, learn_ctr))
+    # per-guide floor (2026-12-13): ~2% x trend weight (max 1.0), 0 for guides weighted <= 0.3 (out of season),
+    # so floors add up to well under 100% and seasonal weights actually decide the split.
+    guide_floor = {g: (0.0 if tw.get(g, 1.0) <= 0.3 else 0.02 * min(tw.get(g, 1.0), 1.0)) for g in guides}
+    guide_p = win_probs(guide_t, weights={g: tw.get(g, 1.0) for g in guides}, rng=rng, cap=0.35,
+                        sampler=click_sampler(guide_t, learn_ctr), floor=guide_floor)
 
     pal_t = arm_table(pins, stats, canon_palette, list(PALETTES), today)
     pal_p = win_probs(pal_t, rng=rng, cap=PALETTE_CAP, sampler=click_sampler(pal_t, learn_ctr))
