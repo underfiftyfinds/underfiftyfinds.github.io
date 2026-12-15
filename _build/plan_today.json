@@ -1,10 +1,22 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
    "style": "headline (X under $Y)",
-   "guide": "bathroom-decor-under-30",
+   "guide": "viral-amazon-finds-under-50",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "3-item callout",
+   "guide": "viral-amazon-finds-under-50",
    "palette": "bold white",
    "colors": {
     "bg": "#FFFFFF",
@@ -12,25 +24,23 @@
     "acc": "#E63946",
     "card": "#F3F3F3"
    },
-   "format": "short",
-   "launch_boost": true
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "bathroom-decor-under-30",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short",
-   "launch_boost": true
+   "format": "wordy"
   },
   {
    "style": "3-item callout",
-   "guide": "living-room-decor-on-a-budget",
+   "guide": "bedroom-decor-under-50",
+   "palette": "bold white",
+   "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "acc": "#E63946",
+    "card": "#F3F3F3"
+   },
+   "format": "short"
+  },
+  {
+   "style": "minimal (big headline)",
+   "guide": "vision-board-supplies-under-25",
    "palette": "candy pink",
    "colors": {
     "bg": "#F7C6D4",
@@ -42,7 +52,7 @@
   },
   {
    "style": "3-item callout",
-   "guide": "bedroom-decor-under-50",
+   "guide": "vision-board-supplies-under-25",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -50,19 +60,7 @@
     "acc": "#B5634B",
     "card": "#FFFDF9"
    },
-   "format": "wordy"
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "viral-amazon-finds-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
+   "format": "short"
   }
  ]
 }
