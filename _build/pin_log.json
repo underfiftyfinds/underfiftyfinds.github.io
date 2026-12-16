@@ -4443,6 +4443,22 @@
       "style": "video pin",
       "title_added": true,
       "via": "api-queue"
+    },
+    {
+      "date": "2026-12-16",
+      "pin_id": "251709066672030140",
+      "board": "Home Decor Under $50",
+      "image": "canva:DAHd7AiYlfw",
+      "canva_url": "https://canva.link/gi672re302w0o0h",
+      "link": "/bathroom-decor-under-30/",
+      "style": "canva photo pin",
+      "palette": "midnight navy",
+      "headline": "14 Bathroom Decor Ideas Under $30",
+      "search_phrase": "bathroom decor ideas",
+      "title_added": true,
+      "title": "Bathroom Decor Ideas Under $30: 14 Cheap Finds That Make a Small Bathroom Look Expensive",
+      "posted_via": "PinResource/create (button page board picker has failed for days)",
+      "note": "canva photo pin test #19; first Canva pin for the bathroom guide; 4 picks + '+10 more'; subtitle 'Make a small bathroom look expensive'; 1st Canva attempt passed the check (read-design thumbnail)"
     }
   ]
 }
