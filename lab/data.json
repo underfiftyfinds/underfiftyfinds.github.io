@@ -3293,81 +3293,18 @@
   {
    "date": "2026-12-17",
    "mode": "learning (reach x click rate per pin)",
-   "plan": [
-    {
-     "style": "dark quote",
-     "guide": "apartment-decor-on-a-budget",
-     "palette": "cream classic",
-     "colors": {
-      "bg": "#F4EDE4",
-      "ink": "#2B2420",
-      "acc": "#B5634B",
-      "card": "#FFFDF9"
-     },
-     "format": "wordy",
-     "launch_boost": true
-    },
-    {
-     "style": "headline (X under $Y)",
-     "guide": "apartment-decor-on-a-budget",
-     "palette": "cream classic",
-     "colors": {
-      "bg": "#F4EDE4",
-      "ink": "#2B2420",
-      "acc": "#B5634B",
-      "card": "#FFFDF9"
-     },
-     "format": "short",
-     "launch_boost": true
-    },
-    {
-     "style": "minimal (big headline)",
-     "guide": "bedroom-decor-under-50",
-     "palette": "christmas red",
-     "colors": {
-      "bg": "#B3202A",
-      "ink": "#FFF7EE",
-      "acc": "#F2C14E",
-      "card": "#8E1820"
-     },
-     "format": "wordy"
-    },
-    {
-     "style": "single-product spotlight",
-     "guide": "bedroom-decor-under-50",
-     "palette": "cream classic",
-     "colors": {
-      "bg": "#F4EDE4",
-      "ink": "#2B2420",
-      "acc": "#B5634B",
-      "card": "#FFFDF9"
-     },
-     "format": "wordy"
-    },
-    {
-     "style": "minimal (big headline)",
-     "guide": "new-years-eve-party-finds-under-25",
-     "palette": "midnight navy",
-     "colors": {
-      "bg": "#14213D",
-      "ink": "#FFFFFF",
-      "acc": "#FCA311",
-      "card": "#1E2F55"
-     },
-     "format": "short"
-    }
-   ],
+   "plan": [],
    "style_share": {
     "numbered list": 0.093,
-    "dark quote": 0.152,
+    "dark quote": 0.164,
     "3-item callout": 0.093,
-    "minimal (big headline)": 0.125,
+    "minimal (big headline)": 0.113,
     "headline (X under $Y)": 0.35,
     "single-product spotlight": 0.093,
     "teaser (curiosity gap)": 0.093
    },
    "guide_share": {
-    "gifts-for-him-under-50": 0.0,
+    "gifts-for-him-under-50": 0.001,
     "stocking-stuffers-under-15": 0.0,
     "white-elephant-gifts-under-25": 0.0,
     "gifts-for-mom": 0.0,
@@ -3381,30 +3318,30 @@
     "gifts-for-sister-brother-under-30": 0.0,
     "last-minute-amazon-gifts-under-25": 0.016,
     "new-years-eve-party-finds-under-25": 0.02,
-    "vision-board-supplies-under-25": 0.078,
-    "viral-amazon-finds-under-50": 0.168,
-    "bedroom-decor-under-50": 0.251,
-    "living-room-decor-on-a-budget": 0.141,
-    "bathroom-decor-under-30": 0.183,
-    "apartment-decor-on-a-budget": 0.143
+    "vision-board-supplies-under-25": 0.074,
+    "viral-amazon-finds-under-50": 0.173,
+    "bedroom-decor-under-50": 0.227,
+    "living-room-decor-on-a-budget": 0.158,
+    "bathroom-decor-under-30": 0.187,
+    "apartment-decor-on-a-budget": 0.144
    },
    "palette_share": {
     "cream classic": 0.35,
-    "christmas red": 0.121,
-    "evergreen gold": 0.165,
-    "candy pink": 0.121,
-    "midnight navy": 0.121,
-    "bold white": 0.121
+    "christmas red": 0.122,
+    "evergreen gold": 0.163,
+    "candy pink": 0.122,
+    "midnight navy": 0.122,
+    "bold white": 0.122
    },
    "format_share": {
-    "short": 0.428,
-    "wordy": 0.572
+    "short": 0.43,
+    "wordy": 0.57
    }
   }
  ],
  "updated": "2026-12-17",
  "mode": "learning (reach x click rate per pin)",
- "total_pins": 262,
+ "total_pins": 267,
  "total_impressions": 7625,
  "total_clicks": 16,
  "styles": {
@@ -3433,7 +3370,7 @@
    "reach_per_pin": 56.15385
   },
   "dark quote": {
-   "pins": 29,
+   "pins": 30,
    "impressions": 925,
    "clicks": 5,
    "saves": 4,
@@ -3457,7 +3394,7 @@
    "reach_per_pin": 24.625
   },
   "minimal (big headline)": {
-   "pins": 24,
+   "pins": 26,
    "impressions": 153,
    "clicks": 1,
    "saves": 3,
@@ -3469,7 +3406,7 @@
    "reach_per_pin": 9.3125
   },
   "headline (X under $Y)": {
-   "pins": 45,
+   "pins": 46,
    "impressions": 1356,
    "clicks": 5,
    "saves": 12,
@@ -3481,7 +3418,7 @@
    "reach_per_pin": 30.84375
   },
   "single-product spotlight": {
-   "pins": 33,
+   "pins": 34,
    "impressions": 125,
    "clicks": 0,
    "saves": 6,
@@ -3663,7 +3600,7 @@
    "reach_per_pin": 2.2
   },
   "new-years-eve-party-finds-under-25": {
-   "pins": 13,
+   "pins": 14,
    "impressions": 15,
    "clicks": 0,
    "saves": 0,
@@ -3699,7 +3636,7 @@
    "reach_per_pin": null
   },
   "bedroom-decor-under-50": {
-   "pins": 12,
+   "pins": 14,
    "impressions": 4,
    "clicks": 0,
    "saves": 0,
@@ -3735,7 +3672,7 @@
    "reach_per_pin": null
   },
   "apartment-decor-on-a-budget": {
-   "pins": 0,
+   "pins": 2,
    "impressions": 0,
    "clicks": 0,
    "saves": 0,
@@ -3771,15 +3708,15 @@
  },
  "style_share": {
   "numbered list": 0.093,
-  "dark quote": 0.152,
+  "dark quote": 0.164,
   "3-item callout": 0.093,
-  "minimal (big headline)": 0.125,
+  "minimal (big headline)": 0.113,
   "headline (X under $Y)": 0.35,
   "single-product spotlight": 0.093,
   "teaser (curiosity gap)": 0.093
  },
  "guide_share": {
-  "gifts-for-him-under-50": 0.0,
+  "gifts-for-him-under-50": 0.001,
   "stocking-stuffers-under-15": 0.0,
   "white-elephant-gifts-under-25": 0.0,
   "gifts-for-mom": 0.0,
@@ -3793,80 +3730,17 @@
   "gifts-for-sister-brother-under-30": 0.0,
   "last-minute-amazon-gifts-under-25": 0.016,
   "new-years-eve-party-finds-under-25": 0.02,
-  "vision-board-supplies-under-25": 0.078,
-  "viral-amazon-finds-under-50": 0.168,
-  "bedroom-decor-under-50": 0.251,
-  "living-room-decor-on-a-budget": 0.141,
-  "bathroom-decor-under-30": 0.183,
-  "apartment-decor-on-a-budget": 0.143
+  "vision-board-supplies-under-25": 0.074,
+  "viral-amazon-finds-under-50": 0.173,
+  "bedroom-decor-under-50": 0.227,
+  "living-room-decor-on-a-budget": 0.158,
+  "bathroom-decor-under-30": 0.187,
+  "apartment-decor-on-a-budget": 0.144
  },
- "today": [
-  {
-   "style": "dark quote",
-   "guide": "apartment-decor-on-a-budget",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy",
-   "launch_boost": true
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "apartment-decor-on-a-budget",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short",
-   "launch_boost": true
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "bedroom-decor-under-50",
-   "palette": "christmas red",
-   "colors": {
-    "bg": "#B3202A",
-    "ink": "#FFF7EE",
-    "acc": "#F2C14E",
-    "card": "#8E1820"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "single-product spotlight",
-   "guide": "bedroom-decor-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "new-years-eve-party-finds-under-25",
-   "palette": "midnight navy",
-   "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
-   },
-   "format": "short"
-  }
- ],
+ "today": [],
  "palettes": {
   "cream classic": {
-   "pins": 116,
+   "pins": 119,
    "impressions": 6971,
    "clicks": 14,
    "saves": 47,
@@ -3878,7 +3752,7 @@
    "reach_per_pin": 41.76923
   },
   "christmas red": {
-   "pins": 26,
+   "pins": 27,
    "impressions": 116,
    "clicks": 0,
    "saves": 4,
@@ -3914,7 +3788,7 @@
    "reach_per_pin": 4.56522
   },
   "midnight navy": {
-   "pins": 28,
+   "pins": 29,
    "impressions": 77,
    "clicks": 0,
    "saves": 1,
@@ -3940,15 +3814,15 @@
  },
  "palette_share": {
   "cream classic": 0.35,
-  "christmas red": 0.121,
-  "evergreen gold": 0.165,
-  "candy pink": 0.121,
-  "midnight navy": 0.121,
-  "bold white": 0.121
+  "christmas red": 0.122,
+  "evergreen gold": 0.163,
+  "candy pink": 0.122,
+  "midnight navy": 0.122,
+  "bold white": 0.122
  },
  "formats": {
   "short": {
-   "pins": 62,
+   "pins": 64,
    "impressions": 384,
    "clicks": 1,
    "saves": 6,
@@ -3960,7 +3834,7 @@
    "reach_per_pin": 8.56818
   },
   "wordy": {
-   "pins": 97,
+   "pins": 100,
    "impressions": 3177,
    "clicks": 4,
    "saves": 16,
@@ -3973,7 +3847,7 @@
   }
  },
  "format_share": {
-  "short": 0.428,
-  "wordy": 0.572
+  "short": 0.43,
+  "wordy": 0.57
  }
 }
