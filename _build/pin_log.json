@@ -4566,6 +4566,95 @@
    "title": "Vision Board Ideas Under $25: 14 Cheap Supplies for Your 2027 Vision Board",
    "posted_via": "PinResource/create (button page board picker has failed for days)",
    "note": "canva photo pin test #20; 4 picks + '+10 more'; subtitle 'Make your 2027 board tonight'; 1st Canva attempt passed the check (read-design thumbnail)"
+  },
+  {
+   "date": "2026-12-18",
+   "pin_id": "251709066672054310",
+   "board": "Amazon Finds Under $25",
+   "image": "pins/pin235_viral_headline_cream.png",
+   "link": "/viral-amazon-finds-under-50/",
+   "style": "headline (X under $Y)",
+   "palette": "cream classic",
+   "format": "wordy",
+   "headline": "Amazon finds under $50 that went viral",
+   "search_phrase": "amazon finds",
+   "title": "Amazon Finds Under $50 That Went Viral: Owala, Stanley, Mighty Patch, The Pink Stuff + 11 More",
+   "title_added": true,
+   "posted_via": "PinResource/create"
+  },
+  {
+   "date": "2026-12-18",
+   "pin_id": "251709066672054311",
+   "board": "Apartment Decor on a Budget",
+   "image": "pins/pin236_apartment_headline_white.png",
+   "link": "/apartment-decor-on-a-budget/",
+   "style": "headline (X under $Y)",
+   "palette": "bold white",
+   "format": "wordy",
+   "headline": "Renter-friendly room decor under $50",
+   "search_phrase": "room decor",
+   "title": "Room Decor Under $50: Renter-Friendly Apartment Decor Ideas (Peel and Stick, No Drilling)",
+   "title_added": true,
+   "posted_via": "PinResource/create",
+   "also_saved_to": [
+    {
+     "board": "Home Decor Under $50",
+     "repin_id": "251709066672054318",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "pin_id": "251709066672054312",
+   "board": "Home Decor Under $50",
+   "image": "pins/pin237_livingroom_quote_white.png",
+   "link": "/living-room-decor-on-a-budget/",
+   "style": "dark quote",
+   "palette": "bold white",
+   "format": "wordy",
+   "headline": "Same couch. New living room.",
+   "search_phrase": "living room decor on a budget",
+   "title": "Living Room Decor on a Budget: Pillow Covers, Plaid Throw, Brass Lamp + 11 Finds Under $50",
+   "title_added": true,
+   "posted_via": "PinResource/create",
+   "also_saved_to": [
+    {
+     "board": "Apartment Decor on a Budget",
+     "repin_id": "251709066672054319",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "pin_id": "251709066672054313",
+   "board": "Home Decor Under $50",
+   "image": "pins/pin238_livingroom_teaser_cream.png",
+   "link": "/living-room-decor-on-a-budget/",
+   "style": "teaser (curiosity gap)",
+   "palette": "cream classic",
+   "format": "short",
+   "headline": "The one swap that makes a living room look styled",
+   "search_phrase": "living room decor ideas",
+   "title": "Living Room Decor Ideas: The One Swap That Makes a Living Room Look Styled (Under $50)",
+   "title_added": true,
+   "posted_via": "PinResource/create"
+  },
+  {
+   "date": "2026-12-18",
+   "pin_id": "251709066672054315",
+   "board": "Home Decor Under $50",
+   "image": "pins/pin239_bedroom_quote_navy.png",
+   "link": "/bedroom-decor-under-50/",
+   "style": "dark quote",
+   "palette": "midnight navy",
+   "format": "short",
+   "headline": "Make your bed the best part of your day.",
+   "search_phrase": "bedroom decor ideas",
+   "title": "Bedroom Decor Ideas Under $50: Satin Pillowcases, Quilted Comforter, Knit Throw + 11 Cozy Finds",
+   "title_added": true,
+   "posted_via": "PinResource/create"
   }
  ]
 }
