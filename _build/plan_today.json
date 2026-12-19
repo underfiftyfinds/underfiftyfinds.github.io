@@ -1,46 +1,10 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
-   "style": "headline (X under $Y)",
-   "guide": "viral-amazon-finds-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "apartment-decor-on-a-budget",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "dark quote",
-   "guide": "living-room-decor-on-a-budget",
-   "palette": "bold white",
-   "colors": {
-    "bg": "#FFFFFF",
-    "ink": "#111111",
-    "acc": "#E63946",
-    "card": "#F3F3F3"
-   },
-   "format": "wordy"
-  },
-  {
    "style": "teaser (curiosity gap)",
-   "guide": "living-room-decor-on-a-budget",
+   "guide": "apartment-decor-on-a-budget",
    "palette": "cream classic",
    "colors": {
     "bg": "#F4EDE4",
@@ -51,8 +15,20 @@
    "format": "short"
   },
   {
-   "style": "dark quote",
-   "guide": "bedroom-decor-under-50",
+   "style": "teaser (curiosity gap)",
+   "guide": "bathroom-decor-under-30",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "living-room-decor-on-a-budget",
    "palette": "midnight navy",
    "colors": {
     "bg": "#14213D",
@@ -60,7 +36,31 @@
     "acc": "#FCA311",
     "card": "#1E2F55"
    },
-   "format": "short"
+   "format": "wordy"
+  },
+  {
+   "style": "minimal (big headline)",
+   "guide": "vision-board-supplies-under-25",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "wordy"
+  },
+  {
+   "style": "teaser (curiosity gap)",
+   "guide": "viral-amazon-finds-under-50",
+   "palette": "candy pink",
+   "colors": {
+    "bg": "#F7C6D4",
+    "ink": "#3A1020",
+    "acc": "#D6234A",
+    "card": "#FFE4EC"
+   },
+   "format": "wordy"
   }
  ]
 }
