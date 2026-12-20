@@ -1,66 +1,30 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
-   "style": "teaser (curiosity gap)",
-   "guide": "apartment-decor-on-a-budget",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
-  },
-  {
-   "style": "teaser (curiosity gap)",
-   "guide": "bathroom-decor-under-30",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "short"
-  },
-  {
-   "style": "headline (X under $Y)",
-   "guide": "living-room-decor-on-a-budget",
-   "palette": "midnight navy",
-   "colors": {
-    "bg": "#14213D",
-    "ink": "#FFFFFF",
-    "acc": "#FCA311",
-    "card": "#1E2F55"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "minimal (big headline)",
-   "guide": "vision-board-supplies-under-25",
-   "palette": "evergreen gold",
-   "colors": {
-    "bg": "#1F4D3A",
-    "ink": "#FFF8EC",
-    "acc": "#E0B252",
-    "card": "#173B2C"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "teaser (curiosity gap)",
+   "style": "single-product spotlight",
    "guide": "viral-amazon-finds-under-50",
-   "palette": "candy pink",
+   "palette": "cream classic",
    "colors": {
-    "bg": "#F7C6D4",
-    "ink": "#3A1020",
-    "acc": "#D6234A",
-    "card": "#FFE4EC"
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
    },
    "format": "wordy"
+  },
+  {
+   "style": "teaser (curiosity gap)",
+   "guide": "living-room-decor-on-a-budget",
+   "palette": "cream classic",
+   "colors": {
+    "bg": "#F4EDE4",
+    "ink": "#2B2420",
+    "acc": "#B5634B",
+    "card": "#FFFDF9"
+   },
+   "format": "short"
   }
  ]
 }
