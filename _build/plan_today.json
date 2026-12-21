@@ -1,21 +1,9 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "mode": "learning (reach x click rate per pin)",
  "plan": [
   {
-   "style": "single-product spotlight",
-   "guide": "viral-amazon-finds-under-50",
-   "palette": "cream classic",
-   "colors": {
-    "bg": "#F4EDE4",
-    "ink": "#2B2420",
-    "acc": "#B5634B",
-    "card": "#FFFDF9"
-   },
-   "format": "wordy"
-  },
-  {
-   "style": "teaser (curiosity gap)",
+   "style": "headline (X under $Y)",
    "guide": "living-room-decor-on-a-budget",
    "palette": "cream classic",
    "colors": {
@@ -25,6 +13,18 @@
     "card": "#FFFDF9"
    },
    "format": "short"
+  },
+  {
+   "style": "headline (X under $Y)",
+   "guide": "apartment-decor-on-a-budget",
+   "palette": "evergreen gold",
+   "colors": {
+    "bg": "#1F4D3A",
+    "ink": "#FFF8EC",
+    "acc": "#E0B252",
+    "card": "#173B2C"
+   },
+   "format": "wordy"
   }
  ]
 }
