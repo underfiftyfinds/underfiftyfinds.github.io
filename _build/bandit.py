@@ -179,6 +179,31 @@ def allocate(probs, n, rng=random):
     return out
 
 
+def allocate_distinct(probs, n, rng=random):
+    """2026-12-21 review: one pin per guide per day (RESET rule 2). Samples without replacement;
+    only repeats a guide once every guide with a share > 0 has been used."""
+    out, left = [], {k: v for k, v in probs.items() if v > 0}
+    for _ in range(n):
+        if not left:
+            left = {k: v for k, v in probs.items() if v > 0}
+        pick = allocate({k: v / sum(left.values()) for k, v in left.items()}, 1, rng)[0]
+        out.append(pick)
+        left.pop(pick, None)
+    return out
+
+
+# 2026-12-21 review: seasonal palettes are only planned inside their window (month, day) inclusive.
+SEASONAL_PALETTES = {"christmas red": ((11, 1), (12, 20))}
+
+
+def palette_in_season(name, today):
+    w = SEASONAL_PALETTES.get(name)
+    if not w:
+        return True
+    m, d = int(today[5:7]), int(today[8:10])
+    return w[0] <= (m, d) <= w[1]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pins", type=int, default=3)
@@ -215,7 +240,9 @@ def main():
                         sampler=click_sampler(guide_t, learn_ctr), floor=guide_floor)
 
     pal_t = arm_table(pins, stats, canon_palette, list(PALETTES), today)
-    pal_p = win_probs(pal_t, rng=rng, cap=PALETTE_CAP, sampler=click_sampler(pal_t, learn_ctr))
+    pal_live = {k: v for k, v in pal_t.items() if palette_in_season(k, today)}
+    pal_p = win_probs(pal_live, rng=rng, cap=max(PALETTE_CAP, 1.0 / max(len(pal_live), 1)),
+                      sampler=click_sampler(pal_live, learn_ctr))
     fmt_t = arm_table(pins, stats, canon_format, ["short", "wordy"], today)
     fmt_p = win_probs(fmt_t, rng=rng, cap=1 - FORMAT_FLOOR, sampler=click_sampler(fmt_t, learn_ctr), floor=FORMAT_FLOOR)
     if exploring:
@@ -228,7 +255,7 @@ def main():
         t = sum(tws.values()) or 1.0
         guide_p = {g: v / t for g, v in tws.items()}
     plan = [{"style": s, "guide": g, "palette": c, "colors": PALETTES[c]}
-            for s, g, c in zip(allocate(style_p, a.pins, rng), allocate(guide_p, a.pins, rng), allocate(pal_p, a.pins, rng))]
+            for s, g, c in zip(allocate(style_p, a.pins, rng), allocate_distinct(guide_p, a.pins, rng), allocate(pal_p, a.pins, rng))]
     # FORMAT SPLIT (Micah 2026-11-21 started 50/50). From 2026-12-06 the share follows the bandit (floor 25% each):
     # wordy pins got ~3x the views of short pins at the same age (p=0.005).
     n_wordy = min(len(plan), max(0, round(fmt_p["wordy"] * len(plan))))
