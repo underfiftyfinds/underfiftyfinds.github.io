@@ -9,7 +9,7 @@ HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
 <header class="site"><div class="wrap"><a class="logo" href="/">Under <span>Fifty</span> Finds</a>
-<nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
+<nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="/how-we-pick/">How we pick</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
 <main class="wrap">"""
 import datetime as _dt
 def SHIP():
@@ -21,7 +21,7 @@ def SHIP():
     return ""
 
 DISC = '<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. This page contains affiliate links, so if you buy through them I may earn a small commission at no extra cost to you. Prices change often; check Amazon for the current price.</p>'
-FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <a href="/privacy/">Privacy policy</a>.</div></footer></body></html>"""
+FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <a href="/how-we-pick/">How we pick</a> · <a href="/privacy/">Privacy policy</a>.</div></footer></body></html>"""
 
 SITE = "https://underfiftyfinds.github.io"
 
@@ -112,8 +112,8 @@ wire('who',function(b){who=b.dataset.who});wire('budget',function(b){max=+b.data
     (d / "index.html").write_text("\n".join(out))
 
 def build_home(guides):
-    out = [HEAD.format(title="Under Fifty Finds | Gift ideas and Amazon finds under $50", desc="Hand-picked gift ideas and Amazon finds under $50 that look and feel more expensive.", og=og_tags("Under Fifty Finds: gift ideas and Amazon finds under $50", "Hand-picked gift ideas and Amazon finds under $50 that look and feel more expensive.", "", "website"))]
-    out.append("<h1>Gifts that look like more than they cost.</h1><p class='lede'>Hand-picked gift ideas and Amazon finds under $50, sorted by who you're shopping for.</p>")
+    out = [HEAD.format(title="Under Fifty Finds | Gift ideas and Amazon finds under $50", desc="Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", og=og_tags("Under Fifty Finds: gift ideas and Amazon finds under $50", "Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", "", "website"))]
+    out.append("<h1>Gifts that look like more than they cost.</h1><p class='lede'>Researched gift ideas and Amazon finds under $50, sorted by who you're shopping for.</p>")
     out.append("<a class='finder-cta' href='/gift-finder/'><strong>Gift Finder</strong><span>Every pick in one place. Choose who and your budget.</span></a>")
     out.append("<div class='guides'>")
     for g in guides:
@@ -123,8 +123,29 @@ def build_home(guides):
     out.append("</div>" + DISC + FOOT)
     (ROOT / "index.html").write_text("\n".join(out))
 
+def build_howwepick():
+    body = """<h1>How we pick</h1>
+<p class='lede'>Every guide on Under Fifty Finds follows the same few rules, and we're upfront about how the work gets done.</p>
+<h2>The rules every pick has to pass</h2>
+<ul>
+<li><strong>Under the price line.</strong> Each guide has a ceiling (under $15, $25 or $50) and every pick was under it when we added it. Prices change, so always check the current price on the retailer's page.</li>
+<li><strong>Proven, not just cheap.</strong> We favor products with a long track record and lots of buyer feedback over brand-new listings.</li>
+<li><strong>Fits the person.</strong> A pick has to make sense for who the guide is for, with a one-line reason you can read in two seconds.</li>
+<li><strong>Easy to get.</strong> We prefer items that ship fast and are easy to return.</li>
+<li><strong>No paid placements.</strong> No brand pays to be included.</li>
+</ul>
+<h2>Who does the work</h2>
+<p>Under Fifty Finds is run by Micah, with help from Claude, an AI assistant. Claude researches popular gift picks across public gift guides and product listings, drafts the guides and the short reasons, and builds the site. We have not personally tested every product, and we never invent reviews or pretend to have used something we haven't. When we have hands-on experience with a pick, we'll say so.</p>
+<h2>How we make money</h2>
+<p>Links to retailers are affiliate links. If you buy through one, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Commissions never decide what makes a list.</p>
+<h2>Spotted something wrong?</h2>
+<p>If a link is broken, a price has jumped or a product changed, let us know through our <a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest page</a> and we'll fix the guide.</p>"""
+    out = HEAD.format(title="How we pick | Under Fifty Finds", desc="How Under Fifty Finds chooses gift ideas under $50, who does the work, and how affiliate links work.", og=og_tags("How we pick | Under Fifty Finds", "How Under Fifty Finds chooses gift ideas under $50.", "/how-we-pick/", "website")) + body + FOOT
+    d = ROOT / "how-we-pick"; d.mkdir(exist_ok=True); (d / "index.html").write_text(out)
+
 guides = json.loads((ROOT / "_build" / "guides.json").read_text())
 for g in guides: build_guide(g)
 build_finder(guides)
 build_home(guides)
+build_howwepick()
 print("built", [g["slug"] for g in guides])
