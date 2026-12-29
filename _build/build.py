@@ -9,7 +9,7 @@ HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
 <header class="site"><div class="wrap"><a class="logo" href="/">Under <span>Fifty</span> Finds</a>
-<nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="/how-we-pick/">How we pick</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
+<nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="/room-builder/">Room Builder</a><a href="/how-we-pick/">How we pick</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
 <main class="wrap">"""
 import datetime as _dt
 def SHIP():
@@ -115,6 +115,7 @@ def build_home(guides):
     out = [HEAD.format(title="Under Fifty Finds | Gift ideas and Amazon finds under $50", desc="Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", og=og_tags("Under Fifty Finds: gift ideas and Amazon finds under $50", "Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", "", "website"))]
     out.append("<h1>Gifts that look like more than they cost.</h1><p class='lede'>Researched gift ideas and Amazon finds under $50, sorted by who you're shopping for.</p>")
     out.append("<a class='finder-cta' href='/gift-finder/'><strong>Gift Finder</strong><span>Every pick in one place. Choose who and your budget.</span></a>")
+    out.append("<a class='finder-cta' href='/room-builder/'><strong>Budget Room Builder</strong><span>Pick a room and a budget, get a complete shopping list that fits.</span></a>")
     out.append("<div class='guides'>")
     for g in guides:
         out.append(f"<a class='guide' href='/{g['slug']}/'><span class='tag'>Gift guide</span><h3>{html.escape(g['h1'])}</h3><p>{html.escape(g['card'])}</p></a>")
@@ -143,9 +144,32 @@ def build_howwepick():
     out = HEAD.format(title="How we pick | Under Fifty Finds", desc="How Under Fifty Finds chooses gift ideas under $50, who does the work, and how affiliate links work.", og=og_tags("How we pick | Under Fifty Finds", "How Under Fifty Finds chooses gift ideas under $50.", "/how-we-pick/", "website")) + body + FOOT
     d = ROOT / "how-we-pick"; d.mkdir(exist_ok=True); (d / "index.html").write_text(out)
 
+def build_roombuilder(guides):
+    rooms = json.loads((ROOT / "_build" / "rooms.json").read_text())
+    idx = {}
+    for g in guides:
+        for s in g["sections"]:
+            for it in s["items"]:
+                idx[f"{g['slug']}|{it['name']}"] = it
+    tag = "underfifty-home-20"
+    data = []
+    for r in rooms:
+        items = []
+        for it in r["items"]:
+            src = dict(idx[it["ref"]]) if "ref" in it else dict(it)
+            items.append({"n": src["name"], "w": src.get("why", ""), "b": it["band"], "m": it.get("must", False),
+                          "s": it.get("styles", []), "c": it.get("cat", ""), "u": link(src, tag)})
+        data.append({"id": r["id"], "name": r["name"], "blurb": r["blurb"], "items": items})
+    page = (ROOT / "_build" / "room_builder.html").read_text().replace("__DATA__", json.dumps(data))
+    out = HEAD.format(title="Budget Room Builder: plan a dorm, kitchen or apartment under your budget | Under Fifty Finds",
+                      desc="Pick a room and a budget and get a complete shopping list that fits: dorm rooms, first kitchens, small bathrooms, bedrooms and renter-friendly upgrades.",
+                      og=og_tags("Budget Room Builder | Under Fifty Finds", "Pick a room and a budget, get a complete shopping list that fits.", "/room-builder/", "website")) + page + DISC + FOOT
+    d = ROOT / "room-builder"; d.mkdir(exist_ok=True); (d / "index.html").write_text(out)
+
 guides = json.loads((ROOT / "_build" / "guides.json").read_text())
 for g in guides: build_guide(g)
 build_finder(guides)
 build_home(guides)
 build_howwepick()
+build_roombuilder(guides)
 print("built", [g["slug"] for g in guides])

@@ -1,0 +1,168 @@
+<style>
+.rb-hero{margin:8px 0 18px}
+.rb-hero h1{margin-bottom:6px}
+.rb-step{margin:22px 0 10px;font:600 13px/1 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rb-spaces{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.rb-space{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 14px 12px;min-height:44px}
+.rb-space strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:18px;line-height:1.2}
+.rb-space span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
+.rb-space[aria-pressed=true]{border-color:var(--acc);background:#FBF1EC}
+.rb-pills{display:flex;flex-wrap:wrap;gap:8px}
+.rb-pill{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:9px 16px;font-weight:600;font-size:15px;min-height:24px}
+.rb-pill[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff}
+.rb-space:focus-visible,.rb-pill:focus-visible,.rb-act:focus-visible{outline:3px solid var(--acc-dk);outline-offset:2px}
+.rb-summary{margin:26px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rb-summary h2{margin:0 0 4px;font-size:24px}
+.rb-meter{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.rb-meter i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.rb-small{font-size:14px;color:var(--muted)}
+.rb-group{margin:18px 0 6px;font-family:"Fraunces",Georgia,serif;font-size:20px}
+.rb-item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.rb-item input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc);flex:none}
+.rb-item .rb-body{flex:1;min-width:0}
+.rb-item strong{font-size:16px}
+.rb-item p{margin:3px 0 8px;font-size:15px;color:var(--muted)}
+.rb-item.off{opacity:.5}
+.rb-tags{display:flex;gap:6px;margin:5px 0 2px}
+.rb-band{font:600 11px/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc-dk);background:#F6E3DB;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-must{font:600 11px/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#2f6b3a;background:#DCEFD9;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-item a.btn{font-size:14px;padding:8px 14px}
+.rb-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.rb-act{all:unset;cursor:pointer;background:var(--ink);color:#fff;font-weight:600;font-size:15px;padding:11px 18px;border-radius:10px}
+.rb-act.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.rb-msg{font-size:14px;color:#2f6b3a;min-height:20px}
+.rb-print{display:none}
+@media print{
+  header.site,nav,footer,.rb-controls,.rb-actions,.rb-item a.btn,.rb-noprint,.disclosure{display:none!important}
+  body{background:#fff} .rb-item{border:1px solid #bbb;break-inside:avoid} .rb-summary{border:1px solid #bbb}
+  .rb-print{display:block;margin-top:18px;font-size:13px}
+}
+</style>
+
+<div class="rb-hero">
+  <h1>Budget Room Builder</h1>
+  <p class="lede">Pick a room and a budget. Get a complete, sensible shopping list that fits, with the must-haves first and the nice-to-haves only if there's room.</p>
+</div>
+
+<div class="rb-controls">
+  <div class="rb-step">1. Pick a room</div>
+  <div class="rb-spaces" id="rb-spaces" role="group" aria-label="Room"></div>
+
+  <div class="rb-step">2. Pick your budget</div>
+  <div class="rb-pills" id="rb-budgets" role="group" aria-label="Budget"></div>
+
+  <div class="rb-step">3. Pick a vibe (optional)</div>
+  <div class="rb-pills" id="rb-styles" role="group" aria-label="Style"></div>
+</div>
+
+<section class="rb-summary" aria-live="polite">
+  <h2 id="rb-title">Your list</h2>
+  <div class="rb-small" id="rb-blurb"></div>
+  <div class="rb-meter" aria-hidden="true"><i id="rb-meter"></i></div>
+  <div id="rb-total"></div>
+</section>
+
+<div id="rb-list"></div>
+
+<div class="rb-actions">
+  <button class="rb-act" id="rb-copy" type="button">Copy link to this list</button>
+  <button class="rb-act alt" id="rb-print-btn" type="button">Print checklist</button>
+</div>
+<div class="rb-msg" id="rb-msg" role="status"></div>
+
+<p class="rb-small rb-noprint">How it works: every pick has a price ceiling ("Under $25" means it was under $25 when we added it). Your total is our estimate using those ceilings, so the real total is usually lower. Prices change, so check the current price on each product page. Untick anything you already own and your list makes room for the next best pick. See <a href="/how-we-pick/">how we pick</a>.</p>
+
+<div class="rb-print" id="rb-print"></div>
+
+<script>
+(function(){
+  const DATA = __DATA__;
+  const BUDGETS = [50,100,200,300];
+  const STYLES = [["any","Any"],["cozy","Cozy"],["minimal","Minimal"],["renter","Renter-friendly"],["smallspace","Tiny space"]];
+  const q = new URLSearchParams(location.search);
+  let state = {
+    room: DATA.some(r=>r.id===q.get("room")) ? q.get("room") : DATA[0].id,
+    budget: BUDGETS.includes(+q.get("budget")) ? +q.get("budget") : 100,
+    style: STYLES.some(s=>s[0]===q.get("style")) ? q.get("style") : "any",
+    owned: new Set((q.get("own")||"").split(",").filter(Boolean))
+  };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  function room(){ return DATA.find(r=>r.id===state.room); }
+
+  function plan(){
+    const r = room(), items = r.items.map((it,i)=>({...it,i}));
+    const avail = items.filter(it=>!state.owned.has(String(it.i)));
+    const mustSum = avail.filter(it=>it.m).reduce((a,it)=>a+it.b,0);
+    const tight = mustSum > state.budget;  // can't afford every must-have: cover as many as possible, cheapest first
+    const score = it => (it.m?0:1)*1000 + (!it.m && state.style!=="any" && !it.s.includes(state.style) ? 500 : 0) + (tight && it.m ? it.b : 0) + it.i;
+    const order = items.slice().sort((a,b)=>score(a)-score(b));
+    let total = 0; const picked = new Set();
+    for (const it of order){
+      if (state.owned.has(String(it.i))) continue;
+      if (total + it.b <= state.budget){ picked.add(it.i); total += it.b; }
+    }
+    return {r, items, picked, total};
+  }
+
+  function render(){
+    $("rb-spaces").innerHTML = DATA.map(r=>`<button class="rb-space" type="button" data-room="${r.id}" aria-pressed="${r.id===state.room}"><strong>${esc(r.name)}</strong><span>${esc(r.blurb)}</span></button>`).join("");
+    $("rb-budgets").innerHTML = BUDGETS.map(b=>`<button class="rb-pill" type="button" data-budget="${b}" aria-pressed="${b===state.budget}">$${b}</button>`).join("");
+    $("rb-styles").innerHTML = STYLES.map(([k,l])=>`<button class="rb-pill" type="button" data-style="${k}" aria-pressed="${k===state.style}">${l}</button>`).join("");
+
+    const {r, items, picked, total} = plan();
+    const left = state.budget - total;
+    $("rb-title").textContent = `${r.name} for $${state.budget}`;
+    $("rb-blurb").textContent = r.blurb;
+    $("rb-meter").style.width = Math.min(100, Math.round(total/state.budget*100)) + "%";
+    $("rb-total").innerHTML = `<strong>${picked.size} ${picked.size===1?'item':'items'}, estimated up to $${total}</strong> <span class="rb-small">· about $${left} of room left in your budget</span>`;
+
+    const shown = items.filter(it=>picked.has(it.i) || state.owned.has(String(it.i)));
+    const skipped = items.filter(it=>!picked.has(it.i) && !state.owned.has(String(it.i)));
+    const card = it => {
+      const own = state.owned.has(String(it.i));
+      return `<div class="rb-item${own?" off":""}"><input type="checkbox" ${own?"":"checked"} data-i="${it.i}" aria-label="Include ${esc(it.n)}">
+        <div class="rb-body"><strong>${esc(it.n)}</strong><div class="rb-tags"><span class="rb-band">Under $${it.b}</span>${it.m?'<span class="rb-must">Must-have</span>':""}</div>
+        <p>${own?"You already have this. Tick it to add it back.":esc(it.w)}</p>
+        ${own?"":`<a class="btn" href="${esc(it.u)}" target="_blank" rel="sponsored nofollow noopener" data-i="${it.i}">See it on Amazon</a>`}</div></div>`;
+    };
+    let html = shown.map(card).join("");
+    if (skipped.length){
+      html += `<div class="rb-group rb-noprint">Didn't fit this budget</div><p class="rb-small rb-noprint">Raise the budget or untick something above to make room. </p>` +
+        skipped.map(it=>`<div class="rb-item off rb-noprint"><div class="rb-body"><strong>${esc(it.n)}</strong><div class="rb-tags"><span class="rb-band">Under $${it.b}</span></div><p>${esc(it.w)}</p></div></div>`).join("");
+    }
+    $("rb-list").innerHTML = html;
+    $("rb-print").innerHTML = `Your full list with links: underfiftyfinds.github.io/room-builder/ (choose "${esc(r.name)}" and $${state.budget}). As an Amazon Associate I earn from qualifying purchases.`;
+
+    const p = new URLSearchParams({room:state.room, budget:state.budget, style:state.style});
+    if (state.owned.size) p.set("own",[...state.owned].join(","));
+    history.replaceState(null,"","?"+p.toString());
+  }
+
+  function count(path,title){ try{ if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({path, title, event:true}); }catch(e){} }
+
+  document.addEventListener("click", e=>{
+    const t = e.target.closest("[data-room],[data-budget],[data-style],a.btn[data-i]");
+    if (!t) return;
+    if (t.dataset.room){ state.room = t.dataset.room; state.owned.clear(); count("rb/room/"+state.room,"Room builder: "+state.room); }
+    else if (t.dataset.budget){ state.budget = +t.dataset.budget; count("rb/budget/"+state.budget,"Room builder budget"); }
+    else if (t.dataset.style){ state.style = t.dataset.style; }
+    else if (t.matches("a.btn")){ const it = room().items[+t.dataset.i]; count(`amazon/room-builder/${state.room}/${String(+t.dataset.i+1).padStart(2,"0")}`, it.n); return; }
+    render();
+  });
+  document.addEventListener("change", e=>{
+    if (!e.target.matches(".rb-item input[data-i]")) return;
+    const i = e.target.dataset.i;
+    if (e.target.checked) state.owned.delete(i); else state.owned.add(i);
+    render();
+  });
+  $("rb-copy").addEventListener("click", async ()=>{
+    try{ await navigator.clipboard.writeText(location.href); $("rb-msg").textContent = "Link copied. Send it to a roommate, parent or friend."; }
+    catch(e){ $("rb-msg").textContent = "Copy this link from your address bar to share the list."; }
+    count("rb/share","Room builder: copy link");
+  });
+  $("rb-print-btn").addEventListener("click", ()=>{ count("rb/print","Room builder: print"); window.print(); });
+  render();
+})();
+</script>

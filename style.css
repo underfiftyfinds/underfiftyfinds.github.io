@@ -10,7 +10,7 @@ header.site{border-bottom:1px solid var(--line);background:var(--card)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:12px}
 .logo{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:22px;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
 .logo span{color:var(--acc)}
-nav a{text-decoration:none;color:var(--muted);font-size:15px;margin-left:14px}
+nav a{text-decoration:none;color:var(--muted);font-size:15px;margin-left:14px;white-space:nowrap;display:inline-block}
 .disclosure{font-size:13.5px;color:var(--muted);background:#EFE5D9;border-radius:10px;padding:10px 14px;margin:22px 0}
 h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15;letter-spacing:-.015em}
 h1{font-size:clamp(32px,7vw,48px);margin:26px 0 10px}

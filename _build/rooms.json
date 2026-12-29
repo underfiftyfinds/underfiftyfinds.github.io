@@ -1,0 +1,810 @@
+[
+ {
+  "id": "dorm",
+  "name": "Dorm room",
+  "blurb": "The stuff you actually need for a small shared room, then the cozy extras.",
+  "items": [
+   {
+    "name": "Mattress topper (Twin XL)",
+    "search": "Twin XL mattress topper 3 inch memory foam dorm",
+    "band": 50,
+    "why": "Dorm mattresses are thin and well used. This is the single biggest comfort upgrade.",
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Sleep"
+   },
+   {
+    "name": "Twin XL sheet set",
+    "search": "Twin XL sheet set microfiber dorm",
+    "band": 25,
+    "why": "Standard twin sheets won't fit dorm beds. Twin XL is the size you need.",
+    "must": true,
+    "styles": [],
+    "cat": "Sleep"
+   },
+   {
+    "name": "Clip-on reading lamp",
+    "search": "clip on desk lamp LED USB rechargeable bed",
+    "band": 20,
+    "why": "Clips to a bunk or desk, so you can read without waking a roommate.",
+    "must": true,
+    "styles": [
+     "minimal",
+     "smallspace"
+    ],
+    "cat": "Light"
+   },
+   {
+    "name": "Surge protector with USB ports",
+    "search": "surge protector power strip USB C flat plug 6 ft",
+    "band": 20,
+    "why": "Dorms never have enough outlets. Get one with USB so the cords stay tidy.",
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Desk"
+   },
+   {
+    "name": "Shower caddy tote",
+    "search": "portable shower caddy tote mesh dorm",
+    "band": 15,
+    "why": "For carrying your stuff to a shared bathroom without dripping everywhere.",
+    "must": true,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Bath"
+   },
+   {
+    "name": "Collapsible laundry hamper",
+    "search": "collapsible laundry hamper with handles",
+    "band": 15,
+    "why": "Folds flat when you don't need it and carries easily to the laundry room.",
+    "must": true,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Rolling under-bed storage",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "name": "Over-the-door organizer",
+    "search": "over the door organizer with pockets clear",
+    "band": 20,
+    "why": "Turns the back of the door into storage for shoes, snacks or supplies.",
+    "must": false,
+    "styles": [
+     "smallspace",
+     "renter"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "name": "Damage-free hooks (variety pack)",
+    "search": "command hooks variety pack damage free",
+    "band": 20,
+    "why": "Most dorms ban nails. These hang towels, lights and bags without wall damage.",
+    "must": false,
+    "styles": [
+     "renter",
+     "minimal"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Curtain string lights",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Light"
+   },
+   {
+    "name": "Small desk fan",
+    "search": "small quiet USB desk fan",
+    "band": 20,
+    "why": "Dorms are often warm. A quiet fan helps you sleep and study.",
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Comfort"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Chunky knit throw blanket",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Sleep"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Satin pillowcases (2-pack)",
+    "band": 15,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Sleep"
+   },
+   {
+    "name": "Mini desk organizer",
+    "search": "mesh desk organizer with drawer small",
+    "band": 20,
+    "why": "Keeps a tiny desk usable instead of buried.",
+    "must": false,
+    "styles": [
+     "minimal",
+     "smallspace"
+    ],
+    "cat": "Desk"
+   }
+  ]
+ },
+ {
+  "id": "kitchen",
+  "name": "First kitchen starter kit",
+  "blurb": "The core tools to actually cook in your first place, without a bloated set.",
+  "items": [
+   {
+    "name": "8-inch chef's knife",
+    "search": "Victorinox Fibrox Pro 8 inch chef's knife",
+    "band": 50,
+    "why": "One good knife does 90% of the work. A long-time budget favorite with home cooks.",
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Prep"
+   },
+   {
+    "name": "Cutting board set",
+    "search": "cutting board set plastic dishwasher safe 3 piece",
+    "band": 25,
+    "why": "Separate boards for raw meat and produce, and they go in the dishwasher.",
+    "must": true,
+    "styles": [],
+    "cat": "Prep"
+   },
+   {
+    "name": "10-inch nonstick skillet",
+    "search": "T-fal Ultimate Hard Anodized nonstick fry pan 10 inch",
+    "band": 35,
+    "why": "Eggs, stir fries, grilled cheese. The pan you'll use every day.",
+    "must": true,
+    "styles": [],
+    "cat": "Cook"
+   },
+   {
+    "name": "Half sheet baking pan",
+    "search": "Nordic Ware natural aluminum half sheet pan",
+    "band": 20,
+    "why": "Roasted vegetables, cookies and sheet-pan dinners. Easy to clean and hard to ruin.",
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Cook"
+   },
+   {
+    "name": "Measuring cups and spoons set",
+    "search": "stainless steel measuring cups and spoons set",
+    "band": 20,
+    "why": "Needed for almost every recipe you'll try.",
+    "must": true,
+    "styles": [],
+    "cat": "Prep"
+   },
+   {
+    "name": "Mixing bowl set with lids",
+    "search": "mixing bowls with lids set stainless steel",
+    "band": 30,
+    "why": "Mixing, marinating and storing leftovers, all in one set.",
+    "must": true,
+    "styles": [],
+    "cat": "Prep"
+   },
+   {
+    "name": "Silicone cooking utensil set",
+    "search": "silicone kitchen utensil set with holder",
+    "band": 25,
+    "why": "Spatulas, spoons and tongs that won't scratch your new pans.",
+    "must": true,
+    "styles": [],
+    "cat": "Cook"
+   },
+   {
+    "name": "Can opener",
+    "search": "OXO Good Grips can opener",
+    "band": 20,
+    "why": "Easy to forget until the first night you need one.",
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Prep"
+   },
+   {
+    "name": "Colander",
+    "search": "collapsible colander silicone",
+    "band": 15,
+    "why": "Draining pasta and rinsing produce. The collapsible kind stores flat.",
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Prep"
+   },
+   {
+    "name": "Glass food storage containers",
+    "search": "Rubbermaid Brilliance glass food storage containers",
+    "band": 40,
+    "why": "Meal prep and leftovers that stack neatly and don't stain.",
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "name": "Instant-read meat thermometer",
+    "search": "ThermoPro TP03H instant read meat thermometer",
+    "band": 15,
+    "why": "Takes the guessing out of chicken and steak.",
+    "must": false,
+    "styles": [],
+    "cat": "Cook",
+    "asin": "B07Y51PCW7"
+   },
+   {
+    "ref": "viral-amazon-finds-under-50|Bamboo expandable drawer organizer",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "minimal",
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "name": "Over-the-sink dish rack",
+    "search": "over the sink dish drying rack roll up",
+    "band": 25,
+    "why": "Saves precious counter space in a small kitchen.",
+    "must": false,
+    "styles": [
+     "smallspace",
+     "renter"
+    ],
+    "cat": "Clean"
+   },
+   {
+    "ref": "viral-amazon-finds-under-50|Scrub Daddy sponge set",
+    "band": 15,
+    "must": false,
+    "styles": [],
+    "cat": "Clean"
+   }
+  ]
+ },
+ {
+  "id": "bathroom",
+  "name": "Small bathroom refresh",
+  "blurb": "Make a small or rental bathroom feel cleaner, calmer and more organized.",
+  "items": [
+   {
+    "ref": "bathroom-decor-under-30|Chenille bath mat",
+    "band": 20,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Basics"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Ruffle or waffle shower curtain",
+    "band": 25,
+    "must": true,
+    "styles": [],
+    "cat": "Basics"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Turkish cotton hand towels",
+    "band": 30,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Basics"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Adhesive corner shower caddy",
+    "band": 20,
+    "must": true,
+    "styles": [
+     "renter",
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Slim rolling storage cart",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Amber glass soap dispensers (2-pack)",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Counter"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Gold mirrored vanity tray",
+    "band": 15,
+    "must": false,
+    "styles": [],
+    "cat": "Counter"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Clear apothecary jars",
+    "band": 15,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Counter"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Diatomite stone soap dish",
+    "band": 15,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Counter"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Preserved eucalyptus stems",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Extras"
+   },
+   {
+    "ref": "bathroom-decor-under-30|LED mirror backlight strip",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Extras"
+   },
+   {
+    "ref": "bathroom-decor-under-30|Hideaway plunger caddy",
+    "band": 15,
+    "must": false,
+    "styles": [],
+    "cat": "Basics"
+   }
+  ]
+ },
+ {
+  "id": "bedroom",
+  "name": "Bedroom glow-up",
+  "blurb": "Better sleep, softer light and less clutter for a bedroom that feels finished.",
+  "items": [
+   {
+    "ref": "bedroom-decor-under-50|Quilted down-alternative comforter",
+    "band": 50,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Bed"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Satin pillowcases (2-pack)",
+    "band": 15,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Bed"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Blackout curtains (2 panels)",
+    "band": 30,
+    "must": true,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Windows"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Rechargeable touch table lamp",
+    "band": 30,
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Chunky knit throw blanket",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Bed"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Oversized lumbar pillow cover",
+    "band": 15,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Bed"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Curtain string lights",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Motion-activated under-bed light",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Woven storage basket",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Fabric drawer organizers (set)",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "minimal",
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Rolling under-bed storage",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Faux fur area rug",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Floor"
+   },
+   {
+    "ref": "bedroom-decor-under-50|Arched wall mirror",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Walls"
+   }
+  ]
+ },
+ {
+  "id": "living",
+  "name": "Living room on a budget",
+  "blurb": "Pillows, light and a few finishing touches that make a living room look put together.",
+  "items": [
+   {
+    "ref": "living-room-decor-on-a-budget|Textured pillow covers (2-pack)",
+    "band": 20,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Sofa"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Plaid fringe throw blanket",
+    "band": 35,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Sofa"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Rechargeable brass table lamp",
+    "band": 40,
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Framed wall art set of 3",
+    "band": 30,
+    "must": true,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Stretch sofa slipcover",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Sofa"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Plug-in wall sconce",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Flameless candles with remote",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Woven blanket basket",
+    "band": 25,
+    "must": false,
+    "styles": [
+     "cozy",
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Round rattan serving tray",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Table"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Textured ceramic vase",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Table"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Faux olive branches",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Table"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Matte black taper candle holders (3-pack)",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Table"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Decorative bookends",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Shelves"
+   },
+   {
+    "ref": "living-room-decor-on-a-budget|Round metal wall mirror",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "minimal"
+    ],
+    "cat": "Walls"
+   }
+  ]
+ },
+ {
+  "id": "renter",
+  "name": "Renter-friendly apartment upgrades",
+  "blurb": "No drilling, no lost deposit. Upgrades you can take with you when you move.",
+  "items": [
+   {
+    "ref": "apartment-decor-on-a-budget|Removable wall hooks (big pack)",
+    "band": 20,
+    "must": true,
+    "styles": [
+     "renter",
+     "minimal"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Adhesive picture ledge shelves",
+    "band": 25,
+    "must": true,
+    "styles": [
+     "renter",
+     "minimal"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Warm smart bulbs",
+    "band": 30,
+    "must": true,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Stick-on LED cabinet lights",
+    "band": 25,
+    "must": true,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Tension curtain rods",
+    "band": 20,
+    "must": false,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Windows"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Linen-look curtain panels",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Windows"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Over-the-door full-length mirror",
+    "band": 40,
+    "must": false,
+    "styles": [
+     "renter",
+     "smallspace"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Peel and stick backsplash tiles",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "renter"
+    ],
+    "cat": "Kitchen"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Peel and stick wallpaper",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "renter",
+     "cozy"
+    ],
+    "cat": "Walls"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Rechargeable wall sconces (2-pack)",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "renter",
+     "cozy"
+    ],
+    "cat": "Light"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Rolling slim storage cart",
+    "band": 30,
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Storage"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Washable area rug",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Floor"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Folding room divider screen",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "smallspace"
+    ],
+    "cat": "Space"
+   },
+   {
+    "ref": "apartment-decor-on-a-budget|Large faux plant",
+    "band": 50,
+    "must": false,
+    "styles": [
+     "cozy"
+    ],
+    "cat": "Extras"
+   }
+  ]
+ }
+]
