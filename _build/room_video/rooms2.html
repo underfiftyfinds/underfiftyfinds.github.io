@@ -80,7 +80,7 @@ const S=SC[Q]; const ITEMS=S.items;
 const P=new URLSearchParams(location.search);const HOOK=P.get('hook')||'challenge',EP=(P.get('ep')||'1').padStart(2,'0'),CTA=P.get('cta')||'tt';
 const NOUN={dorm:['Can $100 set up','a dorm room?'],kitchen:['Can $100 set up','a first kitchen?'],bathroom:['Can $100 fix up','a bare bathroom?']}[Q];
 const KEY={dorm:'DORM',kitchen:'KITCHEN',bathroom:'BATH'}[Q];const LABEL={dorm:'DORM',kitchen:'KITCHEN',bathroom:'BATHROOM'}[Q];
-let HL=NOUN;if(HOOK=='contrast'&&Q=='dorm')HL=['Some dorms cost $15,000.','This one: $100.'];if(HOOK=='pov')HL=['POV: new keys,','$100 budget. Go.'];if(HOOK=='build')HL=['Build mode,','but the prices are real'];
+let HL=NOUN;if(HOOK=='contrast'&&Q=='dorm')HL=['Some dorms cost $15,000.','This one: $100.'];if(HOOK=='pov')HL=['POV: new keys,','$100 budget. Go.'];if(HOOK=='build')HL=['Build mode,','but the prices are real'];if(HOOK=='loading')HL=[{dorm:'Dorm room',kitchen:'First kitchen',bathroom:'Bathroom'}[Q]+' on $100:','loading...'];
 const TOTAL=ITEMS.reduce((a,b)=>a+b.p,0);
 function walls(a,b){X.save();X.globalAlpha*=.18;poly([iso(0,0,0),iso(6.4,0,0),iso(6.4,6.4,0),iso(0,6.4,0)].map(p=>[p[0],p[1]+26]),'#000');X.restore();
   poly([iso(0,0,0),iso(0,6,0),iso(0,6,4.6),iso(0,0,4.6)],a);poly([iso(0,0,0),iso(6,0,0),iso(6,0,4.6),iso(0,0,4.6)],b);
