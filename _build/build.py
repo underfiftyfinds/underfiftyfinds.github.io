@@ -72,7 +72,8 @@ def og_tags(title, desc, path, kind="article"):
     except (OSError, ValueError):
         pass
     e = html.escape
-    return (f'\n<meta property="og:type" content="{kind}"><meta property="og:site_name" content="Under Fifty Finds">'
+    canon = f'{SITE}/{path.strip("/") + "/" if path.strip("/") else ""}'
+    return (f'\n<link rel="canonical" href="{canon}"><meta property="og:type" content="{kind}"><meta property="og:site_name" content="Under Fifty Finds">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:url" content="{SITE}/{path.strip("/") + "/" if path.strip("/") else ""}">{img}')
 
@@ -219,4 +220,11 @@ build_finder(guides)
 build_home(guides)
 build_howwepick()
 build_roombuilder(guides)
+# sitemap + robots for Google Search Console
+import datetime as _d2
+today = _d2.date.today().isoformat()
+paths = ["", "room-builder/", "gift-finder/", "how-we-pick/", "privacy/"] + [g["slug"] + "/" for g in guides]
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    "".join(f"<url><loc>{SITE}/{p}</loc><lastmod>{today}</lastmod></url>\n" for p in paths) + "</urlset>\n")
+(ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /lab/\nDisallow: /oauth/\nDisallow: /queue/\nDisallow: /poster/\n\nSitemap: {SITE}/sitemap.xml\n")
 print("built", [g["slug"] for g in guides])

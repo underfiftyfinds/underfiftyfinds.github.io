@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /lab/
+Disallow: /oauth/
+Disallow: /queue/
+Disallow: /poster/
+
+Sitemap: https://underfiftyfinds.com/sitemap.xml
