@@ -24,6 +24,26 @@ if v=='over': add(buzzer(),L[5]['start']-0.05,SFX); add(kaching(),L[8]['start'],
 if v=='compare': add(kaching(),L[3]['start'],SFX); add(chime([523.25,659.25,783.99]),L[5]['start']+1.0,SFX)
 if v=='found': add(chime([523.25,659.25,783.99,1046.5],1.2,0.25),L[6]['start'],SFX)
 add(whoosh(0.5,0.1),E['T_END']-0.1,SFX); add(chime([783.99,1046.5],0.8,0.18),E['T_END']+0.25,SFX)
+if v=='fixes':
+    for key,dt in [('hamper',0.55),('caddy',0.55),('door',0.55)]:
+        e=[x for x in E['EV'] if x['key']==key][0]
+        for i in range(5): add(pop(500+i*80,1500+i*150,0.1,0.25),e['t']+dt+i*0.09+0.4,SFX)
+    e=[x for x in E['EV'] if x['key']=='surge'][0]; add(chime([880,1174.7],0.4,0.15,0.05),e['t']+0.6,SFX)
+    add(kaching(),L[7]['start'],SFX)
+    # original beat, 100 BPM, quiet under the voice
+    bpm=100;beat=60/bpm;start=L[1]['start']
+    def kick():t=tt(0.25);return 0.9*np.sin(2*np.pi*np.cumsum(50+90*np.exp(-t*25))/SR)*np.exp(-t*9)
+    def snare():t=tt(0.18);x=np.random.default_rng(7).standard_normal(len(t));return 0.45*x*np.exp(-t*22)
+    def hat():t=tt(0.05);x=np.random.default_rng(3).standard_normal(len(t));x=np.diff(x,prepend=0);return 0.18*x*np.exp(-t*80)
+    def bass(f):t=tt(beat*0.9);return 0.35*np.sin(2*np.pi*f*t)*np.minimum(1,(beat*0.9-t)*8)*np.minimum(1,t*60)
+    prog=[55.0,55.0,65.41,49.0]
+    n=int((E['T_END']-start)/beat)
+    for b in range(n):
+        tb=start+b*beat
+        if b%4 in (0,2): add(kick(),tb,0.32)
+        if b%4 in (1,3): add(snare(),tb,0.28)
+        add(hat(),tb,0.3); add(hat(),tb+beat/2,0.22)
+        add(bass(prog[(b//4)%4]),tb,0.3)
 for i,l in enumerate(L):
     a,sr=sf.read(f'{v}_{i}.wav'); assert sr==SR; add(a,l['start'],1.0)
 out=out[:int(SR*E['DUR'])]; out=out/max(1e-9,np.abs(out).max())*0.9; out[-int(SR*0.1):]*=np.linspace(1,0,int(SR*0.1))

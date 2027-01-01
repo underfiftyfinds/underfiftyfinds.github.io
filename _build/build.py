@@ -215,8 +215,20 @@ def build_roombuilder(guides):
                       og=og_tags("Budget Room Builder | Under Fifty Finds", "Pick a room and a budget, get a complete shopping list that fits.", "/room-builder/", "website")) + page + DISC + FOOT
     d = ROOT / "room-builder"; d.mkdir(exist_ok=True); (d / "index.html").write_text(out)
 
+def build_shortlinks():
+    """Short, sayable links for videos: underfiftyfinds.com/dorm -> Room Builder preset. Counted in GoatCounter as shortlink/<room>."""
+    for slug, room in [("dorm", "dorm"), ("kitchen", "kitchen"), ("bathroom", "bathroom"), ("bedroom", "bedroom"), ("living", "living"), ("renter", "renter")]:
+        target = f"/room-builder/?room={room}&budget=100&src=video"
+        gc = (f'<script>window.goatcounter={{path:"shortlink/{slug}"}};</script><script data-goatcounter="https://{GC}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>' if GC else "")
+        page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Under Fifty Finds: {room} on a budget</title><meta name="robots" content="noindex"><link rel="canonical" href="{SITE}/room-builder/">
+{gc}<script>setTimeout(function(){{location.replace("{target}")}},450);</script></head>
+<body style="font-family:system-ui;padding:40px"><p>Opening your list... <a href="{target}">Tap here if it doesn't open.</a></p></body></html>"""
+        d = ROOT / slug; d.mkdir(exist_ok=True); (d / "index.html").write_text(page)
+
 guides = json.loads((ROOT / "_build" / "guides.json").read_text())
 for g in guides: build_guide(g)
+build_shortlinks()
 build_finder(guides)
 build_home(guides)
 build_howwepick()

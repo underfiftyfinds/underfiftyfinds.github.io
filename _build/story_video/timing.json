@@ -131,5 +131,56 @@
   ],
   "end": 23.726,
   "sr": 24000
+ },
+ "fixes": {
+  "lines": [
+   {
+    "text": "Your dorm has two outlets, zero storage, and the worst lighting ever.",
+    "start": 0.15,
+    "dur": 3.488
+   },
+   {
+    "text": "Fixed. Under twenty bucks each.",
+    "start": 3.858,
+    "dur": 1.481
+   },
+   {
+    "text": "Cords everywhere? A surge protector with USB ports.",
+    "start": 5.559,
+    "dur": 3.129
+   },
+   {
+    "text": "Clothes on the floor? A collapsible hamper. Folds flat when you don't need it.",
+    "start": 8.908,
+    "dur": 3.724
+   },
+   {
+    "text": "Too dark to study? A clip-on lamp. Clips right onto your desk or bed.",
+    "start": 12.851,
+    "dur": 3.615
+   },
+   {
+    "text": "Bottles all over? A shower caddy. Grab it and go.",
+    "start": 16.687,
+    "dur": 2.565
+   },
+   {
+    "text": "No closet space? An over-the-door organizer. Instant storage.",
+    "start": 19.472,
+    "dur": 3.542
+   },
+   {
+    "text": "Five fixes. Ninety bucks total.",
+    "start": 23.234,
+    "dur": 1.755
+   },
+   {
+    "text": "Comment DORM for the list, or go to under fifty finds dot com slash dorm.",
+    "start": 25.21,
+    "dur": 4.181
+   }
+  ],
+  "end": 29.61,
+  "sr": 24000
  }
 }
