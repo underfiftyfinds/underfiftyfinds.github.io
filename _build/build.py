@@ -37,6 +37,7 @@ ICONS = {
  "living": '<path d="M4 17v-5a2 2 0 0 1 4 0v2h8v-2a2 2 0 0 1 4 0v5H4zM6 10V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2M6 17v2M18 17v2"/>',
  "renter": '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/>',
  "gift": '<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zM12 7c1.5-3 5-3.5 5-1s-3 1-5 1z"/>',
+ "box": '<path d="M3 8l9-4 9 4-9 4-9-4zM3 8v8l9 4 9-4V8M12 12v8"/>',
  "spark": '<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 3v4M17 5h4"/>',
 }
 def svg(k, size=28, sw=1.8):
@@ -44,7 +45,7 @@ def svg(k, size=28, sw=1.8):
 FG = {"dorm": "#fff", "kitchen": "#141414", "bathroom": "#141414", "bedroom": "#fff", "living": "#141414", "renter": "#fff", "gifts": "#fff"}
 def sty(k): return f"--c:var(--{k});--cf:{FG[k]}"
 THEME = {"bedroom-decor-under-50": ("bedroom", "bedroom"), "living-room-decor-on-a-budget": ("living", "living"),
-         "bathroom-decor-under-30": ("bathroom", "bathroom"), "apartment-decor-on-a-budget": ("dorm", "living"),
+         "bathroom-decor-under-30": ("bathroom", "bathroom"), "small-space-organization-under-25": ("bathroom", "box"), "apartment-decor-on-a-budget": ("dorm", "living"),
          "viral-amazon-finds-under-50": ("kitchen", "spark"), "new-years-eve-party-finds-under-25": ("renter", "spark"),
          "vision-board-supplies-under-25": ("bedroom", "spark")}
 def theme(g):
