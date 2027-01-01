@@ -6,9 +6,10 @@ HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">{og}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400..800&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css"></head><body>
-<header class="site"><div class="wrap"><a class="logo" href="/">Under Fifty Finds</a>
+<header class="site"><div class="wrap"><a class="logo" href="/"><i aria-hidden="true"></i>Under Fifty Finds</a>
 <nav aria-label="Main"><a href="/room-builder/">Room Builder</a><a href="/#guides">Guides</a><a href="/gift-finder/">Gift Finder</a><a href="/how-we-pick/">How we pick</a></nav></div></header>
 <main class="wrap">"""
 import datetime as _dt
@@ -21,9 +22,32 @@ def SHIP():
     return ""
 
 DISC = '<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. This page contains affiliate links, so if you buy through them I may earn a small commission at no extra cost to you. Prices change often; check Amazon for the current price.</p>'
-FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <br><a href="/how-we-pick/">How we pick</a><a href="/privacy/">Privacy policy</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></div></footer></body></html>"""
+FOOT = """</main><footer><div class="wrap"><a class="logo" href="/"><i aria-hidden="true"></i>Under Fifty Finds</a><br>© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <br><a href="/how-we-pick/">How we pick</a><a href="/privacy/">Privacy policy</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></div></footer></body></html>"""
 
-SITE = "https://underfiftyfinds.github.io"
+SITE = "https://underfiftyfinds.com"
+
+# Design system: every room has a color (see style.css), and it follows the room everywhere.
+ICONS = {
+ "dorm": '<path d="M3 18v-6h18v6M3 14h18M5 12V8a2 2 0 0 1 2-2h4v6M3 18v2M21 18v2"/>',
+ "kitchen": '<path d="M4 11h13v1a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-1zM17 12h3M8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2"/>',
+ "bathroom": '<path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/>',
+ "bedroom": '<path d="M9 21h6M12 17v4M7 4h10l2 8H5zM12 12v5"/>',
+ "living": '<path d="M4 17v-5a2 2 0 0 1 4 0v2h8v-2a2 2 0 0 1 4 0v5H4zM6 10V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2M6 17v2M18 17v2"/>',
+ "renter": '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/>',
+ "gift": '<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1s3 1 5 1zM12 7c1.5-3 5-3.5 5-1s-3 1-5 1z"/>',
+ "spark": '<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2zM19 3v4M17 5h4"/>',
+}
+def svg(k, size=28, sw=1.8):
+    return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[k]}</svg>'
+FG = {"dorm": "#fff", "kitchen": "#141414", "bathroom": "#141414", "bedroom": "#fff", "living": "#141414", "renter": "#fff", "gifts": "#fff"}
+def sty(k): return f"--c:var(--{k});--cf:{FG[k]}"
+THEME = {"bedroom-decor-under-50": ("bedroom", "bedroom"), "living-room-decor-on-a-budget": ("living", "living"),
+         "bathroom-decor-under-30": ("bathroom", "bathroom"), "apartment-decor-on-a-budget": ("dorm", "living"),
+         "viral-amazon-finds-under-50": ("kitchen", "spark"), "new-years-eve-party-finds-under-25": ("renter", "spark"),
+         "vision-board-supplies-under-25": ("bedroom", "spark")}
+def theme(g):
+    if g["slug"] in THEME: return THEME[g["slug"]]
+    return {"underfifty-gifts-20": ("gifts", "gift"), "underfifty-finds-20": ("renter", "spark")}.get(g["tag"], ("dorm", "dorm"))
 
 # Visitor counter (GoatCounter, free, no cookies). Off until Micah creates an account and
 # puts its code in _build/site.json as {"goatcounter": "<code>"}. When on, every page counts
@@ -62,15 +86,17 @@ def TIP(g):
 
 def build_guide(g):
     out = [HEAD.format(title=html.escape(g["title"]) + " | Under Fifty Finds", desc=html.escape(g["desc"]), og=og_tags(g["title"], g["desc"], g["slug"]))]
-    out.append(f"<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p>{TIP(g)}{SHIP()}{DISC}")
+    col, ic = theme(g)
+    out.append(f"<section class='band' style='{sty(col)}'>{svg(ic, 40, 1.7)}<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p></section>{TIP(g)}{SHIP()}{DISC}")
     n = 0
     for sec in g["sections"]:
-        out.append(f"<h2>{html.escape(sec['name'])}</h2><p class='section-note'>{html.escape(sec['note'])}</p>")
+        out.append(f"<h2>{html.escape(sec['name'])}</h2><p class='section-note'>{html.escape(sec['note'])}</p><div class='grid'>")
         for it in sec["items"]:
             n += 1
             out.append(f"""<article class="card"><div class="num">{n:02d}</div><h3>{html.escape(it['name'])}</h3>
 <span class="tier">{html.escape(it['tier'])}</span><p>{html.escape(it['why'])}</p>
 <a class="btn" href="{html.escape(link(it, g['tag']))}"{(f' data-goatcounter-click="amazon/{g["slug"]}/{n:02d}" data-goatcounter-title="{html.escape(it["name"])}"' if GC else '')} rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></article>""")
+        out.append("</div>")
     out.append(FOOT)
     d = ROOT / g["slug"]; d.mkdir(exist_ok=True)
     (d / "index.html").write_text("\n".join(out))
@@ -87,11 +113,11 @@ def build_finder(guides):
     title = "Gift Finder: Every Gift Idea Under $50, Sorted by Who and Budget"
     desc = "Every gift idea from our guides in one place. Pick who you're shopping for and your budget, and see only the gifts that fit. All under $50."
     out = [HEAD.format(title=html.escape(title) + " | Under Fifty Finds", desc=html.escape(desc), og=og_tags(title, desc, "gift-finder"))]
-    out.append("<h1>Gift Finder</h1><p class='lede'>Every pick from every guide in one place. Choose who you're shopping for and your budget, and the list sorts itself.</p>" + DISC)
+    out.append(f"<section class='band' style='{sty('gifts')}'>{svg('gift', 40, 1.7)}<h1>Gift Finder</h1><p class='lede'>Every pick from every guide in one place. Choose who you're shopping for and your budget, and the list sorts itself.</p></section>" + DISC)
     chips = "".join(f"<button class='chip' data-who='{s}'>{html.escape(w)}</button>" for s, w in WHO.items() if any(g['slug'] == s for g in guides))
     out.append("<div class='filters'><p class='flabel'>Who</p><div class='chips' id='who'><button class='chip on' data-who='all'>Everyone</button>" + chips + "</div>"
                "<p class='flabel'>Budget</p><div class='chips' id='budget'>" + "".join(f"<button class='chip{' on' if b==50 else ''}' data-max='{b}'>Under ${b}</button>" for b in (10, 15, 25, 50)) + "</div>"
-               "<p class='count' id='count'></p></div><div id='list'>")
+               "<p class='count' id='count'></p></div><div id='list' class='grid'>")
     for g in guides:
         n = 0
         for sec in g["sections"]:
@@ -116,6 +142,9 @@ wire('who',function(b){who=b.dataset.who});wire('budget',function(b){max=+b.data
     d = ROOT / "gift-finder"; d.mkdir(exist_ok=True)
     (d / "index.html").write_text("\n".join(out))
 
+ROOMS = [("dorm","Dorm room","The essentials for a shared room"),("kitchen","First kitchen","Tools to actually cook"),("bathroom","Small bathroom","Cleaner, calmer, organized"),
+         ("bedroom","Bedroom","Better sleep, softer light"),("living","Living room","Finished on a budget"),("renter","Renter upgrades","No drilling, no lost deposit")]
+
 def build_home(guides):
     desc = "Budget finds for small spaces, first apartments and dorms, plus gift guides. Every pick is under $50, with a one-line reason."
     out = [HEAD.format(title="Under Fifty Finds | Home finds and gift ideas under $50", desc=desc, og=og_tags("Under Fifty Finds: home finds and gifts under $50", desc, "", "website"))]
@@ -123,24 +152,25 @@ def build_home(guides):
 <h1>Good stuff for small spaces, all under $50.</h1>
 <p class="lede">Researched picks for dorms, first apartments and tiny rooms, plus gift guides when you need them. Every pick comes with a one-line reason.</p>
 <div class="hero-actions"><a class="btn" href="/room-builder/">Build a room on a budget</a><a class="btn ghost" href="#guides">Browse the guides</a></div></section>""")
-    rooms = [("dorm","Dorm room","The essentials for a shared room"),("kitchen","First kitchen","Tools to actually cook"),("bathroom","Small bathroom","Cleaner, calmer, organized"),
-             ("bedroom","Bedroom","Better sleep, softer light"),("living","Living room","Finished on a budget"),("renter","Renter upgrades","No drilling, no lost deposit")]
-    out.append("<h2>Plan a room</h2><p class='section-note'>Pick a room and a budget, and get a complete list that fits.</p><div class='rooms'>" +
-               "".join(f"<a class='room' href='/room-builder/?room={r}&budget=100'><strong>{n}</strong><span>{d}</span></a>" for r,n,d in rooms) + "</div>")
+    out.append("<section class='mosaic' aria-label='Plan a room'>" + "".join(
+        f"<a class='tile' style='{sty(r)}' href='/room-builder/?room={r}&amp;budget=100'>{svg(r, 52 if i == 0 else 34, 1.7)}<div><strong>{n}</strong><span>{d}</span></div></a>"
+        for i, (r, n, d) in enumerate(ROOMS)) + "</nav>")
     home = [g for g in guides if g["tag"] == "underfifty-home-20"]
     finds = [g for g in guides if g["tag"] == "underfifty-finds-20"]
     gifts = [g for g in guides if g["tag"] == "underfifty-gifts-20"]
-    li = lambda g: f"<li><a href='/{g['slug']}/'><strong>{html.escape(g['h1'])}</strong><span>{html.escape(g['card'])}</span></a></li>"
-    out.append("<h2 id='guides'>Guides</h2><div class='cols'><div><h3 style='margin:18px 0 0'>Home and finds</h3><ul class='guide-list'>" +
+    def li(g):
+        col, ic = theme(g)
+        return f"<li><a href='/{g['slug']}/'><span class='sw' style='{sty(col)}'>{svg(ic, 24, 1.8)}</span><div><strong>{html.escape(g['h1'])}</strong><span>{html.escape(g['card'])}</span></div></a></li>"
+    out.append("<h2 id='guides'>Guides</h2><p class='section-note'>Short lists with a reason for every pick.</p><div class='cols'><div><h3>Home and finds</h3><ul class='guide-list'>" +
                "".join(li(g) for g in home + finds) + "</ul></div>")
     soon = ["Valentine's gifts for him under $50", "Galentine's gifts under $25"]
-    out.append("<div><h3 style='margin:18px 0 0'>Gifts</h3><ul class='guide-list'>" + "".join(li(g) for g in gifts) +
+    out.append("<div><h3>Gifts</h3><ul class='guide-list'>" + "".join(li(g) for g in gifts) +
                "".join(f"<li class='soon'>{html.escape(x)} (coming soon)</li>" for x in soon) + "</ul></div></div>")
     out.append(DISC + FOOT)
     (ROOT / "index.html").write_text("\n".join(out))
 
 def build_howwepick():
-    body = """<h1>How we pick</h1>
+    body = """<div class="read"><h1>How we pick</h1>
 <p class='lede'>Every guide on Under Fifty Finds follows the same few rules, and we're upfront about how the work gets done.</p>
 <h2>The rules every pick has to pass</h2>
 <ul>
@@ -155,7 +185,7 @@ def build_howwepick():
 <h2>How we make money</h2>
 <p>Links to retailers are affiliate links. If you buy through one, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Commissions never decide what makes a list.</p>
 <h2>Spotted something wrong?</h2>
-<p>If a link is broken, a price has jumped or a product changed, let us know through our <a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest page</a> and we'll fix the guide.</p>"""
+<p>If a link is broken, a price has jumped or a product changed, let us know through our <a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest page</a> and we'll fix the guide.</p></div>"""
     out = HEAD.format(title="How we pick | Under Fifty Finds", desc="How Under Fifty Finds chooses gift ideas under $50, who does the work, and how affiliate links work.", og=og_tags("How we pick | Under Fifty Finds", "How Under Fifty Finds chooses gift ideas under $50.", "/how-we-pick/", "website")) + body + FOOT
     d = ROOT / "how-we-pick"; d.mkdir(exist_ok=True); (d / "index.html").write_text(out)
 
@@ -174,7 +204,7 @@ def build_roombuilder(guides):
             src = dict(idx[it["ref"]]) if "ref" in it else dict(it)
             items.append({"n": src["name"], "w": src.get("why", ""), "b": it["band"], "m": it.get("must", False),
                           "s": it.get("styles", []), "c": it.get("cat", ""), "u": link(src, tag)})
-        data.append({"id": r["id"], "name": r["name"], "blurb": r["blurb"], "items": items})
+        data.append({"id": r["id"], "name": r["name"], "blurb": r["blurb"], "items": items, "c": f"var(--{r['id']})", "f": FG[r["id"]], "ic": svg(r["id"], 30, 1.7)})
     page = (ROOT / "_build" / "room_builder.html").read_text().replace("__DATA__", json.dumps(data))
     out = HEAD.format(title="Budget Room Builder: plan a dorm, kitchen or apartment under your budget | Under Fifty Finds",
                       desc="Pick a room and a budget and get a complete shopping list that fits: dorm rooms, first kitchens, small bathrooms, bedrooms and renter-friendly upgrades.",

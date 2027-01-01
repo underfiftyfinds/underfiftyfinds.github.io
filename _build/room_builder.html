@@ -1,47 +1,55 @@
 <style>
-.rb-hero{margin:8px 0 18px}
-.rb-hero h1{margin-bottom:6px}
-.rb-step{margin:22px 0 10px;font:700 15px/1.2 var(--wide);color:var(--muted)}
-.rb-spaces{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
-.rb-space{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:14px 14px 12px;min-height:44px}
-.rb-space strong{display:block;font-weight:800;font-stretch:112%;letter-spacing:-.015em;font-size:18px;line-height:1.2}
-.rb-space span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
-.rb-space[aria-pressed=true]{border-color:var(--acc);background:#EEF2FD}
+.rb-step{margin:26px 0 10px;font:600 16px/1.2 var(--head);letter-spacing:-.02em}
+.rb-spaces{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.rb-space{all:unset;box-sizing:border-box;cursor:pointer;background:var(--soft);border-radius:16px;padding:14px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.rb-space .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--rc);color:var(--rf)}
+.rb-space .ic svg{width:26px;height:26px}
+.rb-space strong{display:block;font:600 15px/1.15 var(--head);letter-spacing:-.02em}
+.rb-space span{display:none}
+.rb-space:hover{background:#ECECE8}
+.rb-space[aria-pressed=true]{background:var(--rc);color:var(--rf)}
+.rb-space[aria-pressed=true] .ic{background:rgba(255,255,255,.18);color:inherit}
+@media (max-width:760px){.rb-spaces{grid-template-columns:repeat(3,1fr)}.rb-space{min-height:100px}}
 .rb-pills{display:flex;flex-wrap:wrap;gap:8px}
-.rb-pill{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:9px 16px;font-weight:600;font-size:15px;min-height:24px}
-.rb-pill[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff}
-.rb-space:focus-visible,.rb-pill:focus-visible,.rb-act:focus-visible{outline:3px solid var(--acc-dk);outline-offset:2px}
-.rb-summary{margin:26px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
-.rb-summary h2{margin:0 0 4px;font-size:24px}
-.rb-meter{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 6px}
-.rb-meter i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.rb-pill{all:unset;cursor:pointer;background:var(--soft);border-radius:99px;padding:9px 17px;font-weight:600;font-size:15px}
+.rb-pill:hover{background:#E8E8E5}
+.rb-pill[aria-pressed=true]{background:var(--ink);color:#fff}
+.rb-space:focus-visible,.rb-pill:focus-visible,.rb-act:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.rb-summary{margin:30px 0 14px}
+.rb-summary h2{margin:0 0 4px;font-size:clamp(24px,3.6vw,32px)}
+.rb-summary .lede{font-size:16.5px}
+.rb-meter{height:12px;background:rgba(127,127,127,.35);border-radius:99px;overflow:hidden;margin:16px 0 8px;max-width:520px}
+.rb-meter i{display:block;height:100%;background:var(--cf);width:0;transition:width .3s}
 .rb-small{font-size:14px;color:var(--muted)}
-.rb-group{margin:18px 0 6px;font-weight:800;font-stretch:112%;letter-spacing:-.015em;font-size:20px}
-.rb-item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:8px 0}
-.rb-item input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc);flex:none}
+.band .rb-small{color:inherit;opacity:.9}
+.rb-group{margin:28px 0 4px;font:600 20px/1.2 var(--head);letter-spacing:-.02em}
+#rb-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+#rb-list .rb-group,#rb-list>p{grid-column:1/-1}
+.rb-item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.rb-item input{width:22px;height:22px;margin-top:2px;accent-color:var(--ink);flex:none}
 .rb-item .rb-body{flex:1;min-width:0}
 .rb-item strong{font-size:16px}
-.rb-item p{margin:3px 0 8px;font-size:15px;color:var(--muted)}
-.rb-item.off{opacity:.5}
-.rb-tags{display:flex;gap:6px;margin:5px 0 2px}
-.rb-band{font:800 12px/1 var(--wide);color:var(--sticker-ink);background:var(--sticker);border-radius:99px;padding:5px 9px;white-space:nowrap}
-.rb-must{font:700 12px/1 var(--wide);color:var(--must-ink);background:var(--must);border-radius:99px;padding:5px 9px;white-space:nowrap}
-.rb-item a.btn{font-size:14px;padding:8px 14px}
-.rb-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.rb-act{all:unset;cursor:pointer;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px}
-.rb-act.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.rb-item p{margin:3px 0 10px;font-size:15px;color:var(--muted)}
+.rb-item.off{opacity:.55;background:var(--soft);border-color:transparent}
+.rb-tags{display:flex;gap:6px;margin:6px 0 2px}
+.rb-band{font:800 12px/1 var(--body);color:var(--sticker-ink);background:var(--sticker);border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-must{font:700 12px/1 var(--body);color:var(--must-ink);background:var(--must);border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-item a.btn{font-size:14px;padding:9px 14px}
+.rb-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.rb-act{all:unset;cursor:pointer;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:12px 18px;border-radius:12px}
+.rb-act.alt{background:var(--soft);color:var(--ink)}
 .rb-msg{font-size:14px;color:#2f6b3a;min-height:20px}
 .rb-print{display:none}
 @media print{
   header.site,nav,footer,.rb-controls,.rb-actions,.rb-item a.btn,.rb-noprint,.disclosure{display:none!important}
-  body{background:#fff} .rb-item{border:1px solid #bbb;break-inside:avoid} .rb-summary{border:1px solid #bbb}
+  body{background:#fff} .band{background:#fff!important;color:#000!important;padding:0} #rb-list{display:block} .rb-item{border:1px solid #bbb;break-inside:avoid;margin:6px 0} .rb-meter{display:none}
   .rb-print{display:block;margin-top:18px;font-size:13px}
 }
 </style>
 
 <div class="rb-hero">
   <h1>Budget Room Builder</h1>
-  <p class="lede">Pick a room and a budget. Get a complete, sensible shopping list that fits, with the must-haves first and the nice-to-haves only if there's room.</p>
+  <p class="lede" style="max-width:60ch">Pick a room and a budget. Get a complete, sensible shopping list that fits, with the must-haves first and the nice-to-haves only if there's room.</p>
 </div>
 
 <div class="rb-controls">
@@ -55,9 +63,9 @@
   <div class="rb-pills" id="rb-styles" role="group" aria-label="Style"></div>
 </div>
 
-<section class="rb-summary" aria-live="polite">
+<section class="rb-summary band" id="rb-band" aria-live="polite">
   <h2 id="rb-title">Your list</h2>
-  <div class="rb-small" id="rb-blurb"></div>
+  <p class="lede" id="rb-blurb"></p>
   <div class="rb-meter" aria-hidden="true"><i id="rb-meter"></i></div>
   <div id="rb-total"></div>
 </section>
@@ -107,12 +115,13 @@
   }
 
   function render(){
-    $("rb-spaces").innerHTML = DATA.map(r=>`<button class="rb-space" type="button" data-room="${r.id}" aria-pressed="${r.id===state.room}"><strong>${esc(r.name)}</strong><span>${esc(r.blurb)}</span></button>`).join("");
+    $("rb-spaces").innerHTML = DATA.map(r=>`<button class="rb-space" type="button" data-room="${r.id}" aria-pressed="${r.id===state.room}" style="--rc:${r.c};--rf:${r.f}"><span class="ic">${r.ic}</span><strong>${esc(r.name)}</strong><span>${esc(r.blurb)}</span></button>`).join("");
     $("rb-budgets").innerHTML = BUDGETS.map(b=>`<button class="rb-pill" type="button" data-budget="${b}" aria-pressed="${b===state.budget}">$${b}</button>`).join("");
     $("rb-styles").innerHTML = STYLES.map(([k,l])=>`<button class="rb-pill" type="button" data-style="${k}" aria-pressed="${k===state.style}">${l}</button>`).join("");
 
     const {r, items, picked, total} = plan();
     const left = state.budget - total;
+    $("rb-band").style.setProperty("--c", r.c); $("rb-band").style.setProperty("--cf", r.f);
     $("rb-title").textContent = `${r.name} for $${state.budget}`;
     $("rb-blurb").textContent = r.blurb;
     $("rb-meter").style.width = Math.min(100, Math.round(total/state.budget*100)) + "%";
@@ -133,7 +142,7 @@
         skipped.map(it=>`<div class="rb-item off rb-noprint"><div class="rb-body"><strong>${esc(it.n)}</strong><div class="rb-tags"><span class="rb-band">Under $${it.b}</span></div><p>${esc(it.w)}</p></div></div>`).join("");
     }
     $("rb-list").innerHTML = html;
-    $("rb-print").innerHTML = `Your full list with links: underfiftyfinds.github.io/room-builder/ (choose "${esc(r.name)}" and $${state.budget}). As an Amazon Associate I earn from qualifying purchases.`;
+    $("rb-print").innerHTML = `Your full list with links: underfiftyfinds.com/room-builder/ (choose "${esc(r.name)}" and $${state.budget}). As an Amazon Associate I earn from qualifying purchases.`;
 
     const p = new URLSearchParams({room:state.room, budget:state.budget, style:state.style});
     if (state.owned.size) p.set("own",[...state.owned].join(","));
