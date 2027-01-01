@@ -5,8 +5,8 @@
   "blurb": "The stuff you actually need for a small shared room, then the cozy extras.",
   "items": [
    {
-    "name": "Mattress topper (Twin XL)",
-    "search": "Twin XL mattress topper 3 inch memory foam dorm",
+    "name": "Gel memory foam mattress topper (Twin XL, 2-inch)",
+    "search": "Linenspa 2 inch gel memory foam mattress topper twin XL",
     "band": 50,
     "why": "Dorm mattresses are thin and well used. This is the single biggest comfort upgrade.",
     "must": true,
@@ -38,7 +38,7 @@
    },
    {
     "name": "Surge protector with USB ports",
-    "search": "surge protector power strip USB C flat plug 6 ft",
+    "search": "surge protector power strip 6 outlets USB C flat plug 5 ft",
     "band": 20,
     "why": "Dorms never have enough outlets. Get one with USB so the cords stay tidy.",
     "must": true,
@@ -49,7 +49,7 @@
    },
    {
     "name": "Shower caddy tote",
-    "search": "portable shower caddy tote mesh dorm",
+    "search": "mesh shower caddy tote portable quick dry dorm",
     "band": 15,
     "why": "For carrying your stuff to a shared bathroom without dripping everywhere.",
     "must": true,
@@ -60,7 +60,7 @@
    },
    {
     "name": "Collapsible laundry hamper",
-    "search": "collapsible laundry hamper with handles",
+    "search": "collapsible pop up mesh laundry hamper with handles",
     "band": 15,
     "why": "Folds flat when you don't need it and carries easily to the laundry room.",
     "must": true,
@@ -80,7 +80,7 @@
    },
    {
     "name": "Over-the-door organizer",
-    "search": "over the door organizer with pockets clear",
+    "search": "Gorilla Grips over the door organizer clear pockets",
     "band": 20,
     "why": "Turns the back of the door into storage for shoes, snacks or supplies.",
     "must": false,
@@ -92,7 +92,7 @@
    },
    {
     "name": "Damage-free hooks (variety pack)",
-    "search": "command hooks variety pack damage free",
+    "search": "Command clear hooks variety kit damage free",
     "band": 20,
     "why": "Most dorms ban nails. These hang towels, lights and bags without wall damage.",
     "must": false,
