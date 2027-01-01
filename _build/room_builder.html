@@ -1,34 +1,34 @@
 <style>
 .rb-hero{margin:8px 0 18px}
 .rb-hero h1{margin-bottom:6px}
-.rb-step{margin:22px 0 10px;font:600 13px/1 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rb-step{margin:22px 0 10px;font:700 15px/1.2 var(--wide);color:var(--muted)}
 .rb-spaces{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
-.rb-space{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 14px 12px;min-height:44px}
-.rb-space strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:18px;line-height:1.2}
+.rb-space{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:14px 14px 12px;min-height:44px}
+.rb-space strong{display:block;font-weight:800;font-stretch:112%;letter-spacing:-.015em;font-size:18px;line-height:1.2}
 .rb-space span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
-.rb-space[aria-pressed=true]{border-color:var(--acc);background:#FBF1EC}
+.rb-space[aria-pressed=true]{border-color:var(--acc);background:#EEF2FD}
 .rb-pills{display:flex;flex-wrap:wrap;gap:8px}
 .rb-pill{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:9px 16px;font-weight:600;font-size:15px;min-height:24px}
 .rb-pill[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff}
 .rb-space:focus-visible,.rb-pill:focus-visible,.rb-act:focus-visible{outline:3px solid var(--acc-dk);outline-offset:2px}
-.rb-summary{margin:26px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rb-summary{margin:26px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
 .rb-summary h2{margin:0 0 4px;font-size:24px}
 .rb-meter{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 6px}
 .rb-meter i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
 .rb-small{font-size:14px;color:var(--muted)}
-.rb-group{margin:18px 0 6px;font-family:"Fraunces",Georgia,serif;font-size:20px}
-.rb-item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.rb-group{margin:18px 0 6px;font-weight:800;font-stretch:112%;letter-spacing:-.015em;font-size:20px}
+.rb-item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:8px 0}
 .rb-item input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc);flex:none}
 .rb-item .rb-body{flex:1;min-width:0}
 .rb-item strong{font-size:16px}
 .rb-item p{margin:3px 0 8px;font-size:15px;color:var(--muted)}
 .rb-item.off{opacity:.5}
 .rb-tags{display:flex;gap:6px;margin:5px 0 2px}
-.rb-band{font:600 11px/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc-dk);background:#F6E3DB;border-radius:99px;padding:5px 9px;white-space:nowrap}
-.rb-must{font:600 11px/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#2f6b3a;background:#DCEFD9;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-band{font:800 12px/1 var(--wide);color:var(--sticker-ink);background:var(--sticker);border-radius:99px;padding:5px 9px;white-space:nowrap}
+.rb-must{font:700 12px/1 var(--wide);color:var(--must-ink);background:var(--must);border-radius:99px;padding:5px 9px;white-space:nowrap}
 .rb-item a.btn{font-size:14px;padding:8px 14px}
 .rb-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.rb-act{all:unset;cursor:pointer;background:var(--ink);color:#fff;font-weight:600;font-size:15px;padding:11px 18px;border-radius:10px}
+.rb-act{all:unset;cursor:pointer;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px}
 .rb-act.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
 .rb-msg{font-size:14px;color:#2f6b3a;min-height:20px}
 .rb-print{display:none}
@@ -116,7 +116,7 @@
     $("rb-title").textContent = `${r.name} for $${state.budget}`;
     $("rb-blurb").textContent = r.blurb;
     $("rb-meter").style.width = Math.min(100, Math.round(total/state.budget*100)) + "%";
-    $("rb-total").innerHTML = `<strong>${picked.size} ${picked.size===1?'item':'items'}, estimated up to $${total}</strong> <span class="rb-small">· about $${left} of room left in your budget</span>`;
+    $("rb-total").innerHTML = `<strong>${picked.size} ${picked.size===1?'item':'items'}, estimated up to $${total}</strong> <span class="rb-small">About $${left} of room left in your budget.</span>`;
 
     const shown = items.filter(it=>picked.has(it.i) || state.owned.has(String(it.i)));
     const skipped = items.filter(it=>!picked.has(it.i) && !state.owned.has(String(it.i)));

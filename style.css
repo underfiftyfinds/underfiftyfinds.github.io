@@ -1,50 +1,103 @@
+/* Under Fifty Finds — "variety store" identity (2026-12-31)
+   Paper + ink, one cobalt for actions, and a yellow price sticker as the signature. */
 :root{
-  --bg:#F4EDE4; --card:#FFFDF9; --ink:#2B2420; --muted:#6E625A; --acc:#B5634B; --acc-dk:#954C37; --line:#E4D8CB;
+  --bg:#F5F6F8; --card:#FFFFFF; --ink:#15171C; --muted:#585E6B; --line:#DDE0E6;
+  --acc:#2450D3; --acc-dk:#1A3BA3; --sticker:#FFE14D; --sticker-ink:#2A2300;
+  --must:#D7F0DF; --must-ink:#1C5E36;
+  --wide:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:var(--acc-dk)}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px}
-header.site{border-bottom:1px solid var(--line);background:var(--card)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:12px}
-.logo{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:22px;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
-.logo span{color:var(--acc)}
-nav a{text-decoration:none;color:var(--muted);font-size:15px;margin-left:14px;white-space:nowrap;display:inline-block}
-.disclosure{font-size:13.5px;color:var(--muted);background:#EFE5D9;border-radius:10px;padding:10px 14px;margin:22px 0}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15;letter-spacing:-.015em}
-h1{font-size:clamp(32px,7vw,48px);margin:26px 0 10px}
-h2{font-size:26px;margin:40px 0 6px}
-.lede{font-size:19px;color:var(--muted);margin:0 0 6px}
-.section-note{color:var(--muted);margin:0 0 14px;font-size:15.5px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;margin:14px 0}
-.num{font-family:"Fraunces",Georgia,serif;font-size:22px;color:var(--acc);line-height:1;margin-bottom:8px}
-.card h3{font-size:20px;margin:0}
-.tier{display:block;font:600 12px/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc-dk);background:#F6E3DB;border-radius:99px;padding:6px 10px;margin:6px 0 2px;width:max-content}
-.card p{margin:6px 0 12px}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:10px;width:max-content}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--wide);font-stretch:100%}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+
+/* header */
+header.site{background:var(--card);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-stretch:118%;font-size:20px;letter-spacing:-.02em;line-height:1}
+.logo span{color:inherit}
+.logo::before{content:"$50";display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sticker);color:var(--sticker-ink);font-size:11px;font-weight:800;font-stretch:100%;letter-spacing:0;transform:rotate(-12deg)}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+nav a{text-decoration:none;color:var(--muted);font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+
+/* type */
+h1,h2,h3{font-weight:800;font-stretch:115%;letter-spacing:-.025em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,7.5vw,56px);margin:34px 0 12px}
+h2{font-size:clamp(24px,4.5vw,30px);margin:44px 0 6px}
+h3{font-size:20px;font-stretch:108%;letter-spacing:-.015em}
+.lede{font-size:19px;line-height:1.55;color:var(--muted);margin:0 0 8px;max-width:62ch}
+.section-note{color:var(--muted);margin:0 0 14px;font-size:16px;max-width:62ch}
+p{max-width:68ch}
+
+/* product card with price sticker */
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 92px 18px 20px;margin:12px 0}
+.num{display:none}
+.card h3{margin:0 0 4px}
+.card p{margin:4px 0 14px;color:#2E333D}
+.tier{position:absolute;top:14px;right:14px;display:grid;place-items:center;text-align:center;width:66px;height:66px;border-radius:50%;
+  background:var(--sticker);color:var(--sticker-ink);font-weight:800;font-size:12.5px;line-height:1.05;padding:8px;transform:rotate(8deg);
+  box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.card:nth-of-type(3n) .tier{transform:rotate(-7deg)}
+.card:nth-of-type(3n+1) .tier{transform:rotate(3deg)}
+
+/* buttons */
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;width:max-content}
 .btn:hover{background:var(--acc-dk)}
-.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 30px}
-.guide{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:var(--ink)}
-.guide h3{margin:0 0 6px;font-size:21px}
-.guide p{margin:0;color:var(--muted);font-size:15px}
-.guide.soon{opacity:.6}
-.guide .tag{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc-dk);font-weight:600}
-footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 40px;font-size:13.5px;color:var(--muted)}
-@media (max-width:480px){nav a{margin-left:10px;font-size:14px}.card{padding:18px 16px}}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
 
-/* Gift Finder (2026-11-27) */
-.finder-tip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:15px}
-.finder-tip a{color:var(--acc);font-weight:600}
-.finder-cta{display:block;background:var(--acc);color:#fff;border-radius:14px;padding:18px 22px;margin:18px 0 24px;text-decoration:none}
-.finder-cta strong{display:block;font-size:20px}.finder-cta span{opacity:.9}
-.filters{position:sticky;top:0;background:var(--bg);padding:10px 0 6px;z-index:5;border-bottom:1px solid var(--line);margin-bottom:16px}
-.flabel{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:8px 0 6px;opacity:.7}
+/* home */
+.hero{padding:10px 0 8px;position:relative}
+.hero h1{max-width:13ch;margin-top:40px}
+.hero .lede{font-size:20px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+.hero-sticker{position:absolute;right:0;top:18px;display:grid;place-items:center;text-align:center;width:118px;height:118px;border-radius:50%;
+  background:var(--sticker);color:var(--sticker-ink);font-weight:800;font-stretch:112%;font-size:15px;line-height:1.05;transform:rotate(12deg)}
+.hero-sticker b{display:block;font-size:34px;letter-spacing:-.03em}
+@media (max-width:620px){.hero-sticker{width:84px;height:84px;font-size:11px;top:8px}.hero-sticker b{font-size:24px}.hero h1{max-width:11ch}}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin:14px 0 8px}
+.room{display:flex;flex-direction:column;justify-content:space-between;min-height:118px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;text-decoration:none;color:var(--ink)}
+.room strong{font-weight:800;font-stretch:112%;font-size:17px;letter-spacing:-.015em;line-height:1.15}
+.room span{font-size:14px;color:var(--muted);line-height:1.35;margin-top:8px}
+.room:hover{border-color:var(--ink)}
+.guide-list{list-style:none;padding:0;margin:10px 0 0;border-top:2px solid var(--ink)}
+.guide-list li{border-bottom:1px solid var(--line)}
+.guide-list a{display:block;padding:14px 2px;text-decoration:none;color:var(--ink)}
+.guide-list a strong{display:block;font-weight:700;font-size:17.5px;line-height:1.3}
+.guide-list a span{display:block;font-size:15px;color:var(--muted);margin-top:2px}
+.guide-list a:hover strong{color:var(--acc)}
+.guide-list .soon{padding:14px 2px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr;gap:0 36px}
+@media (min-width:760px){.cols{grid-template-columns:1fr 1fr}}
+
+/* legacy home pieces still used elsewhere */
+.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0 30px}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;text-decoration:none;color:var(--ink)}
+.guide .tag{display:none}
+.finder-cta{display:block;background:var(--ink);color:#fff;border-radius:8px;padding:16px 20px;margin:14px 0;text-decoration:none}
+.finder-cta strong{display:block;font-size:19px;font-stretch:112%}.finder-cta span{opacity:.85}
+
+/* notes */
+.disclosure{font-size:13.5px;line-height:1.5;color:var(--muted);border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:22px 0}
+.finder-tip{font-size:15.5px;color:var(--muted);margin:10px 0}
+.finder-tip a{font-weight:700}
+.ship-tip{background:#FFF8D6;border-radius:8px;padding:12px 16px;font-size:15px}
+
+/* Gift Finder */
+.filters{position:sticky;top:0;background:var(--bg);padding:10px 0 8px;z-index:5;border-bottom:1px solid var(--line);margin-bottom:16px}
+.flabel{font-size:14px;font-weight:700;margin:8px 0 6px;color:var(--muted)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
-.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+.chip{flex:0 0 auto;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:700 14px var(--wide);cursor:pointer}
 .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.count{font-size:14px;margin:8px 0 0;opacity:.75}
-.from{font-size:13px;color:var(--acc);margin-left:6px}
+.count{font-size:14px;margin:8px 0 0;color:var(--muted)}
+.from{font-size:13px;margin-left:0;display:inline-block}
 
-/* holiday delivery nudge (2026-12-08) */
-.ship-tip{background:#FFF3E0;border:1px solid #F2C14E;border-radius:12px;padding:12px 16px;font-size:15px}
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;font-size:13.5px;color:var(--muted)}
+footer a{margin-right:12px}
+
+@media (max-width:480px){body{font-size:16.5px}.card{padding:18px 84px 16px 16px}.tier{width:58px;height:58px;font-size:11.5px;top:12px;right:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

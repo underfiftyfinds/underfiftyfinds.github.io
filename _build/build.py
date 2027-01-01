@@ -6,10 +6,10 @@ HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">{og}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
-<header class="site"><div class="wrap"><a class="logo" href="/">Under <span>Fifty</span> Finds</a>
-<nav><a href="/">Gift guides</a><a href="/gift-finder/">Gift Finder</a><a href="/room-builder/">Room Builder</a><a href="/how-we-pick/">How we pick</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></nav></div></header>
+<header class="site"><div class="wrap"><a class="logo" href="/">Under Fifty Finds</a>
+<nav aria-label="Main"><a href="/room-builder/">Room Builder</a><a href="/#guides">Guides</a><a href="/gift-finder/">Gift Finder</a><a href="/how-we-pick/">How we pick</a></nav></div></header>
 <main class="wrap">"""
 import datetime as _dt
 def SHIP():
@@ -21,7 +21,7 @@ def SHIP():
     return ""
 
 DISC = '<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. This page contains affiliate links, so if you buy through them I may earn a small commission at no extra cost to you. Prices change often; check Amazon for the current price.</p>'
-FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <a href="/how-we-pick/">How we pick</a> · <a href="/privacy/">Privacy policy</a>.</div></footer></body></html>"""
+FOOT = """</main><footer><div class="wrap">© 2026 Under Fifty Finds. As an Amazon Associate I earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. <br><a href="/how-we-pick/">How we pick</a><a href="/privacy/">Privacy policy</a><a href="https://www.pinterest.com/underfiftyfinds/" rel="noopener">Pinterest</a></div></footer></body></html>"""
 
 SITE = "https://underfiftyfinds.github.io"
 
@@ -55,9 +55,14 @@ def link(item, tag):
         return f"https://www.amazon.com/dp/{item['asin']}?tag={tag}"
     return "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": item["search"], "tag": tag})
 
+def TIP(g):
+    if g["tag"] == "underfifty-gifts-20":
+        return "<p class='finder-tip'>Shopping for more than one person? The <a href='/gift-finder/'>Gift Finder</a> puts every pick in one place, sorted by who and budget.</p>"
+    return "<p class='finder-tip'>Setting up a whole room? The <a href='/room-builder/'>Room Builder</a> makes a complete list that fits your budget.</p>"
+
 def build_guide(g):
     out = [HEAD.format(title=html.escape(g["title"]) + " | Under Fifty Finds", desc=html.escape(g["desc"]), og=og_tags(g["title"], g["desc"], g["slug"]))]
-    out.append(f"<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p><p class='finder-tip'>Shopping for more than one person? <a href='/gift-finder/'>Use the Gift Finder</a>: every pick in one place, sorted by who and budget.</p>{SHIP()}{DISC}")
+    out.append(f"<h1>{html.escape(g['h1'])}</h1><p class='lede'>{html.escape(g['lede'])}</p>{TIP(g)}{SHIP()}{DISC}")
     n = 0
     for sec in g["sections"]:
         out.append(f"<h2>{html.escape(sec['name'])}</h2><p class='section-note'>{html.escape(sec['note'])}</p>")
@@ -112,16 +117,26 @@ wire('who',function(b){who=b.dataset.who});wire('budget',function(b){max=+b.data
     (d / "index.html").write_text("\n".join(out))
 
 def build_home(guides):
-    out = [HEAD.format(title="Under Fifty Finds | Gift ideas and Amazon finds under $50", desc="Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", og=og_tags("Under Fifty Finds: gift ideas and Amazon finds under $50", "Researched gift ideas and Amazon finds under $50 that look and feel more expensive.", "", "website"))]
-    out.append("<h1>Gifts that look like more than they cost.</h1><p class='lede'>Researched gift ideas and Amazon finds under $50, sorted by who you're shopping for.</p>")
-    out.append("<a class='finder-cta' href='/gift-finder/'><strong>Gift Finder</strong><span>Every pick in one place. Choose who and your budget.</span></a>")
-    out.append("<a class='finder-cta' href='/room-builder/'><strong>Budget Room Builder</strong><span>Pick a room and a budget, get a complete shopping list that fits.</span></a>")
-    out.append("<div class='guides'>")
-    for g in guides:
-        out.append(f"<a class='guide' href='/{g['slug']}/'><span class='tag'>Gift guide</span><h3>{html.escape(g['h1'])}</h3><p>{html.escape(g['card'])}</p></a>")
-    for s in ["Valentine's Gifts for Him Under $50", "Galentine's Gifts Under $25"]:
-        out.append(f"<div class='guide soon'><span class='tag'>Coming soon</span><h3>{s}</h3></div>")
-    out.append("</div>" + DISC + FOOT)
+    desc = "Budget finds for small spaces, first apartments and dorms, plus gift guides. Every pick is under $50, with a one-line reason."
+    out = [HEAD.format(title="Under Fifty Finds | Home finds and gift ideas under $50", desc=desc, og=og_tags("Under Fifty Finds: home finds and gifts under $50", desc, "", "website"))]
+    out.append("""<section class="hero"><div class="hero-sticker" aria-hidden="true"><span><b>$50</b>or less</span></div>
+<h1>Good stuff for small spaces, all under $50.</h1>
+<p class="lede">Researched picks for dorms, first apartments and tiny rooms, plus gift guides when you need them. Every pick comes with a one-line reason.</p>
+<div class="hero-actions"><a class="btn" href="/room-builder/">Build a room on a budget</a><a class="btn ghost" href="#guides">Browse the guides</a></div></section>""")
+    rooms = [("dorm","Dorm room","The essentials for a shared room"),("kitchen","First kitchen","Tools to actually cook"),("bathroom","Small bathroom","Cleaner, calmer, organized"),
+             ("bedroom","Bedroom","Better sleep, softer light"),("living","Living room","Finished on a budget"),("renter","Renter upgrades","No drilling, no lost deposit")]
+    out.append("<h2>Plan a room</h2><p class='section-note'>Pick a room and a budget, and get a complete list that fits.</p><div class='rooms'>" +
+               "".join(f"<a class='room' href='/room-builder/?room={r}&budget=100'><strong>{n}</strong><span>{d}</span></a>" for r,n,d in rooms) + "</div>")
+    home = [g for g in guides if g["tag"] == "underfifty-home-20"]
+    finds = [g for g in guides if g["tag"] == "underfifty-finds-20"]
+    gifts = [g for g in guides if g["tag"] == "underfifty-gifts-20"]
+    li = lambda g: f"<li><a href='/{g['slug']}/'><strong>{html.escape(g['h1'])}</strong><span>{html.escape(g['card'])}</span></a></li>"
+    out.append("<h2 id='guides'>Guides</h2><div class='cols'><div><h3 style='margin:18px 0 0'>Home and finds</h3><ul class='guide-list'>" +
+               "".join(li(g) for g in home + finds) + "</ul></div>")
+    soon = ["Valentine's gifts for him under $50", "Galentine's gifts under $25"]
+    out.append("<div><h3 style='margin:18px 0 0'>Gifts</h3><ul class='guide-list'>" + "".join(li(g) for g in gifts) +
+               "".join(f"<li class='soon'>{html.escape(x)} (coming soon)</li>" for x in soon) + "</ul></div></div>")
+    out.append(DISC + FOOT)
     (ROOT / "index.html").write_text("\n".join(out))
 
 def build_howwepick():
