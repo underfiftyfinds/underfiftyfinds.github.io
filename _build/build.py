@@ -2,16 +2,18 @@
 import json, html, pathlib, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+import hashlib
+CSSV = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]  # cache-buster: changes whenever style.css changes
 HEAD = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="p:domain_verify" content="dceb09e46252e908b2a283bb8a5bf025"/>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">{og}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400..800&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css"></head><body>
+<link rel="stylesheet" href="/style.css?v=__CSSV__"></head><body>
 <header class="site"><div class="wrap"><a class="logo" href="/"><i aria-hidden="true"></i>Under Fifty Finds</a>
 <nav aria-label="Main"><a href="/room-builder/">Room Builder</a><a href="/#guides">Guides</a><a href="/gift-finder/">Gift Finder</a><a href="/how-we-pick/">How we pick</a></nav></div></header>
-<main class="wrap">"""
+<main class="wrap">""".replace("__CSSV__", CSSV)
 import datetime as _dt
 def SHIP():
     """Holiday delivery nudge, shown on guide pages through Dec 22 only."""
