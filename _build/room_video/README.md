@@ -10,3 +10,11 @@ Render (from this folder):
 4. Sound effects: generated with numpy (pops, thuds, chimes), muxed with `ffmpeg -c:v copy`.
 
 Fonts: Unbounded and Onest (SIL Open Font License).
+
+## Version 2 (Jan 1, 2027), based on the "Top faceless home video formats" research
+`rooms2.html?room=dorm|kitchen|bathroom&hook=challenge|contrast|pov|build&ep=N&cta=tt|ig|web`
+- Full frame from frame 0; first item lands at 0.35 s (sticker on screen inside 1 s).
+- Rotating hooks; "$100 ROOM EP NN" series badge.
+- Receipt payoff (items, "Up to $X", "$Y to spare") + "Would you live here? Rate it 1 to 10" prompt.
+- 1.2 s end card with a per-platform CTA (TikTok: "Full list: link in bio"; Instagram: "Comment DORM"), then a 0.3 s crossfade back to frame 0 so the video loops.
+- Render: `node render3.js <room> "<query>"`, sound: `python3 sfx.py <items> <t_end> <dur> <out.wav> 0.35 <t_rec>`, mux with `-map_metadata -1`.

@@ -1,5 +1,7 @@
 import numpy as np, wave, sys
 n=int(sys.argv[1]); t_end=float(sys.argv[2]); D=float(sys.argv[3]); outp=sys.argv[4]
+T0=float(sys.argv[5]) if len(sys.argv)>5 else 1.6
+t_rec=float(sys.argv[6]) if len(sys.argv)>6 else None
 SR=44100; out=np.zeros(int(SR*D))
 def add(sig,t):
     i=int(t*SR); m=min(len(sig),len(out)-i)
@@ -15,11 +17,13 @@ def chime(freqs,dur=0.9,vol=0.22,gap=0.07):
     return s
 def whoosh(dur=0.5,vol=0.12):
     m=int(SR*dur); noise=np.random.default_rng(1).standard_normal(m); env=np.sin(np.linspace(0,np.pi,m))**2; k=np.ones(40)/40; return vol*np.convolve(noise,k,'same')*env*3
-T0,STEP=1.6,1.75
-add(whoosh(),0.05)
+STEP=1.75
+if T0>1: add(whoosh(),0.05)
 for k in range(n):
     s=T0+k*STEP; add(whoosh(0.35,0.08),s); add(thud(),s+0.18); add(pop(),s+0.45); add(pop(700,1900,0.1,0.25),s+0.5)
 add(chime([523.25,659.25,783.99,1046.5]),T0+STEP*n+0.2)
-add(whoosh(0.5,0.1),t_end-0.1); add(chime([783.99,1046.5],0.8,0.18),t_end+0.25)
-out=out/max(1e-9,np.abs(out).max())*0.85; out[-int(SR*0.3):]*=np.linspace(1,0,int(SR*0.3))
+add(whoosh(0.5,0.1),t_end-0.1);
+if t_rec: add(whoosh(0.4,0.1),t_rec-0.05); add(pop(500,1600,0.14,0.35),t_rec+0.3); add(chime([1046.5,1318.5],0.5,0.14,0.05),t_rec+0.55)
+add(chime([783.99,1046.5],0.8,0.18),t_end+0.25)
+out=out/max(1e-9,np.abs(out).max())*0.85; out[-int(SR*0.12):]*=np.linspace(1,0,int(SR*0.12))
 with wave.open(outp,'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*32767).astype(np.int16).tobytes())
