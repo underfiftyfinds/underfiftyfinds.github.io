@@ -52,8 +52,8 @@ if(VID=='over'){HEAD=['$100 dorm','without going over?'];
 if(VID=='found'){HEAD=['5 dorm things','under $20 that matter'];
  drop('lamp',LINES[1].start+0.15);drop('surge',LINES[2].start+0.15);drop('hooks',LINES[3].start+0.15);drop('door',LINES[4].start+0.15);drop('caddy',LINES[5].start+0.15);
  const lastS=LINES[6].start;GLOOM=t=>{if(t>=lastS)return 0.55*(1-clamp((t-lastS)/0.8));let n=EV.filter(e=>t>e.t+0.4).length;return 1-0.09*n};WARM=t=>clamp((t-lastS)/0.8);}
-let BADGE='$100 ROOM CHALLENGE',ENDCTA='Full list: link in bio',ENDSUB='Every room, every budget, free.',MESS=null,ZOOM=false;
-if(VID=='fixes'){HEAD=['Dorm problems,','fixed for under $20 each'];BADGE='DORM FIXES';ENDCTA='Comment DORM';ENDSUB='or go to underfiftyfinds.com/dorm';ZOOM=true;
+let BADGE='$100 ROOM CHALLENGE',ENDCTA='underfiftyfinds.com/dorm',ENDSUB='Every room, every budget, free.',MESS=null,ZOOM=false;
+if(VID=='fixes'){HEAD=['Dorm problems,','fixed for under $20 each'];BADGE='DORM FIXES';ENDCTA='underfiftyfinds.com/dorm';ENDSUB='Free list. Every pick under $20.';ZOOM=true;
  drop('surge',wordT(2,3));drop('hamper',wordT(3,5));drop('lamp',wordT(4,5));drop('caddy',wordT(5,4));drop('door',wordT(6,4));TOTALLINE=7;
  const tl=EV[2].t;const lastS=LINES[7].start;GLOOM=t=>t<tl+0.5?1:(t<lastS?1-0.85*clamp((t-tl-0.5)/0.4):0.15*(1-clamp((t-lastS)/0.6)));WARM=t=>clamp((t-lastS)/0.8);
  MESS={surge:EV[0].t,hamper:EV[1].t,caddy:EV[3].t,door:EV[4].t};}
